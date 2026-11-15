@@ -264,7 +264,7 @@ export function TutorFab({ blocked }) {
   const fab = (
     <button type="button" onClick={() => setOpen(true)} aria-label={ctx.study ? 'Ask Dr. Gibson about this concept' : 'Ask Dr. Gibson about this question'}
       style={{
-        position: 'fixed', right: 16, bottom: 16, zIndex: 9000,
+        position: 'fixed', right: 16, bottom: 'var(--fab-bottom, 16px)', zIndex: 9000,
         display: 'flex', alignItems: 'center', gap: 8, padding: '12px 18px',
         borderRadius: 99, border: 'none', background: T.accent, color: '#fff',
         fontSize: 14, fontWeight: 800, cursor: 'pointer', fontFamily: 'inherit',

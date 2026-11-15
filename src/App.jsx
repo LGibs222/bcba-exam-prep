@@ -5,6 +5,8 @@ import { QUESTION_BANK } from './data/questions.js'
 import { MODULE_ENHANCEMENTS } from './data/moduleEnhancements.js'
 import { SAFMEDS_DECKS } from './data/safmedsDecks.js'
 import { TTSButton } from './TTS.jsx'
+import { LESSONS } from './data/lessons.js'
+import LessonPlayer from './LessonPlayer.jsx'
 import { QuickCheck, CategorizeGame, AnimatedVisual, MasteryMap } from './Engagement.jsx'
 import { track } from './tracking.js'
 import { TutorFab, TutorContext, TutorStudyContext, AskTutorButton, useTutorQuestion } from './Tutor.jsx'
@@ -1253,7 +1255,7 @@ const NAV = [
   {id:'welcome',label:'Home',icon:'home',always:true},
   {id:'pretest',label:'Pretest',icon:'clipboard',always:true},
   {id:'pretest_results',label:'Results',icon:'chart',needs:'pretestScores'},
-  {id:'modules',label:'Study',icon:'book',needs:'studyStarted'},
+  {id:'modules',label:'Study',icon:'book',always:true},
   {id:'safmeds',label:'SAFMEDS',icon:'cards',always:true},
   {id:'progress',label:'My Progress',icon:'compass',always:true},
   {id:'exam_intro',label:'Exam',icon:'timer',needs:'examReady'},
@@ -2122,153 +2124,22 @@ function LearningModule({domain,phase,qIndex,answers,onAnswer,onBack,onStartQuiz
   const score = allAnswered?mod.practice.filter((_,i)=>answers[i]===mod.practice[i].correct).length:0
   const passed = score>=4
 
-  if(phase==='content') {
+  // Concept study is the lesson player: one idea per screen, narration synced
+  // to the page, then the applied example, key terms, sort, and self-check.
+  if (phase === 'content') {
     const enh = MODULE_ENHANCEMENTS[domain]?.[conceptIdx] || {}
-    const concept = {...mod.concepts[conceptIdx], ...enh}
-    const ctype = CONCEPT_TYPES[conceptIdx % CONCEPT_TYPES.length]
-    const isLast = conceptIdx === mod.concepts.length - 1
-    const nav = d => setConceptIdx(i => Math.max(0, Math.min(mod.concepts.length-1, i+d)))
-
+    const concept = { ...mod.concepts[conceptIdx], ...enh }
     return (
-      <div style={{maxWidth:680,margin:'0 auto',padding:'24px 20px',fontFamily:'system-ui'}}>
+      <>
         <TutorStudyContext source="module_content"
           study={{domain_name:domain, title:concept.title, body:concept.body, example:concept.example}}/>
-        <button onClick={onBack} style={{background:'none',border:'none',color:C.muted,cursor:'pointer',fontSize:14,marginBottom:14,padding:0}}>← Back to modules</button>
-
-        {/* Module header */}
-        <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:18}}>
-          <span style={{width:40,height:40,borderRadius:10,background:'var(--gold-bg)',color:'var(--gold)',display:'inline-flex',alignItems:'center',justifyContent:'center',fontWeight:800,fontSize:17,flexShrink:0}}>{domain[0]}</span>
-          <h2 style={{fontSize:20,fontWeight:700,color:C.primary,margin:0,fontFamily:'Georgia,serif'}}>{domain}</h2>
-        </div>
-
-        {/* Progress dots + Map toggle */}
-        <div style={{display:'flex',gap:6,marginBottom:14,alignItems:'center'}}>
-          {mod.concepts.map((_,i)=>(
-            <div key={i} onClick={()=>setConceptIdx(i)} style={{height:8,borderRadius:99,cursor:'pointer',flexShrink:0,
-              width:i===conceptIdx?28:8,
-              background:i<=conceptIdx?ctype.color:C.border,
-              transition:'all .3s ease'}}/>
-          ))}
-          <span style={{fontSize:12,color:C.muted,marginLeft:6,flex:1}}>{conceptIdx+1} / {mod.concepts.length}</span>
-          <button onClick={()=>setShowMap(s=>!s)}
-            style={{display:'inline-flex',alignItems:'center',gap:5,padding:'5px 11px',borderRadius:99,border:`1px solid ${C.border}`,background:showMap?ctype.color:C.white,color:showMap?'#fff':ctype.color,cursor:'pointer',fontSize:11,fontWeight:700,fontFamily:'inherit'}}>
-            <Icon name="map" size={12}/>Map
-          </button>
-        </div>
-        {showMap && (
-          <div style={{marginBottom:18}}>
-            <MasteryMap
-              domain={domain}
-              concepts={mod.concepts}
-              progress={conceptProgress}
-              onJumpTo={(i)=>{setConceptIdx(i); setShowMap(false)}}
-              color={ctype.color}
-            />
-          </div>
-        )}
-
-        {/* Animated concept card */}
-        <div key={`${domain}-${conceptIdx}`} className="concept-in"
-          style={{borderRadius:16,overflow:'hidden',border:`1px solid ${ctype.border}`,boxShadow:'0 4px 20px rgba(0,0,0,0.08)',marginBottom:20}}>
-
-          {/* Type header */}
-          <div style={{background:ctype.bg,padding:'11px 20px',borderBottom:`1px solid ${ctype.border}`,display:'flex',alignItems:'center',justifyContent:'space-between'}}>
-            <div style={{display:'flex',alignItems:'center',gap:8}}>
-              <span style={{display:'inline-flex',color:ctype.color}}><Icon name={ctype.icon} size={15}/></span>
-              <span style={{fontSize:11,fontWeight:800,color:ctype.color,textTransform:'uppercase',letterSpacing:'0.08em'}}>{ctype.label}</span>
-            </div>
-            <Pill text={domain.split(' ')[0]} color={C.primary} bg={C.primaryLight}/>
-          </div>
-
-          <div style={{background:C.white,padding:'22px 22px 20px'}}>
-            <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-start',gap:12,marginBottom:14}}>
-              <h3 style={{fontSize:17,fontWeight:800,color:ctype.color,margin:0,lineHeight:1.35,flex:1}}>{concept.title}</h3>
-              <TTSButton
-                token={`mod:${domain}:${conceptIdx}`}
-                text={[concept.title, '. ', concept.body, ...(concept.example ? ['. Example: ', concept.example] : [])]}
-                label="Read"
-                size="xs"
-              />
-            </div>
-            <p style={{fontSize:14,lineHeight:1.82,color:C.text,margin:0}}>{concept.body}</p>
-
-            {/* Applied example */}
-            {concept.example && (
-              <div style={{marginTop:20,background:'var(--gold-bg)',borderLeft:'3px solid var(--gold)',borderRadius:'0 12px 12px 0',padding:'14px 16px'}}>
-                <div style={{fontSize:11,fontWeight:800,color:'var(--gold)',textTransform:'uppercase',letterSpacing:'0.07em',marginBottom:8,display:'flex',alignItems:'center',gap:6}}>
-                  <Icon name="clipboard" size={13}/> Applied Example
-                </div>
-                <p style={{fontSize:14,lineHeight:1.72,color:C.text,margin:0,fontStyle:'italic'}}>{concept.example}</p>
-              </div>
-            )}
-
-            {/* SVG visual */}
-            {concept.visual && (
-              <div className="visual-card" style={{marginTop:20,background:C.grayLight,borderRadius:12,padding:'16px 10px'}}>
-                <ConceptVisual type={concept.visual}/>
-              </div>
-            )}
-
-            {/* Animated visual (optional) */}
-            {concept.animatedVisual && (
-              <div style={{marginTop:20,background:C.grayLight,borderRadius:12,padding:'12px 14px'}}>
-                <AnimatedVisual kind={concept.animatedVisual} color={ctype.color}/>
-              </div>
-            )}
-
-            {/* Key term flip cards */}
-            {concept.keyTerms && concept.keyTerms.length > 0 && (
-              <div style={{marginTop:20}}>
-                <div style={{fontSize:11,fontWeight:800,color:C.muted,textTransform:'uppercase',letterSpacing:'0.07em',marginBottom:10,display:'flex',alignItems:'center',gap:6}}>
-                  <Icon name="key" size={13}/> Key Terms · tap cards to reveal definitions
-                </div>
-                <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(138px,1fr))',gap:8}}>
-                  {concept.keyTerms.map((kt,ki)=>(
-                    <KeyTermCard key={ki} term={kt.term} def={kt.def} color={ctype.color} bg={ctype.bg} border={ctype.border}/>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* Quick Check (active recall prompt) */}
-            {concept.quickCheck && (
-              <QuickCheck
-                quickCheck={concept.quickCheck}
-                color={ctype.color}
-                onRate={(rating)=>onConceptRate?.(conceptIdx, rating)}
-              />
-            )}
-
-            {/* Tap-to-categorize sort game */}
-            {concept.categorize && (
-              <CategorizeGame
-                categorize={concept.categorize}
-                color={ctype.color}
-                onComplete={(r)=>{ if (r.correct === r.total) onConceptRate?.(conceptIdx, 'got-it') }}
-              />
-            )}
-          </div>
-        </div>
-
-        {/* Navigation */}
-        <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:10}}>
-          <button onClick={()=>nav(-1)} disabled={conceptIdx===0}
-            style={{padding:'11px 22px',borderRadius:10,border:`1px solid ${C.border}`,background:C.white,
-              color:conceptIdx===0?C.muted:C.primary,cursor:conceptIdx===0?'default':'pointer',fontSize:14,fontWeight:600}}>
-            ← Previous
-          </button>
-          {isLast
-            ? <button onClick={onStartQuiz}
-                style={{padding:'11px 28px',borderRadius:10,border:'none',background:C.accent,color:'var(--gold-ink)',cursor:'pointer',fontSize:14,fontWeight:700}}>
-                Take Quiz →
-              </button>
-            : <button onClick={()=>nav(1)}
-                style={{padding:'11px 22px',borderRadius:10,border:'none',background:C.primary,color:'var(--bg-base)',cursor:'pointer',fontSize:14,fontWeight:600}}>
-                Next Concept →
-              </button>
-          }
-        </div>
-      </div>
+        <LessonPlayer key={domain} domain={domain} concepts={mod.concepts}
+          enhancements={MODULE_ENHANCEMENTS[domain]} lessons={LESSONS[domain]}
+          progress={conceptProgress} onConceptView={setConceptIdx} onConceptRate={onConceptRate}
+          onBack={onBack} onStartPractice={onStartQuiz}
+          caseLabel="Applied example" backLabel="Modules" practiceLabel="Take the quiz"
+          renderVisual={c => c.visual ? <ConceptVisual type={c.visual}/> : c.animatedVisual ? <AnimatedVisual kind={c.animatedVisual} color="#a87f10"/> : null}/>
+      </>
     )
   }
 
@@ -3709,7 +3580,7 @@ export default function App() {
       pretest:()=>up({phase:'pretest',confirmReset:false,
         qIndex: Math.min(st.qIndex, Math.max(0,(st.pretestQuestions.length||PRETEST_QUESTIONS.length)-1))}),
       pretest_results:()=>st.pretestScores&&up({phase:'pretest_results',confirmReset:false}),
-      modules:()=>(st.pretestScores||st.skippedPretest)&&up({phase:'modules',confirmReset:false}),
+      modules:()=>up((st.pretestScores||st.skippedPretest)?{phase:'modules',confirmReset:false}:{phase:'modules',confirmReset:false,skippedPretest:true,weakDomains:DOMAINS,moduleStatuses:{}}),
       exam_intro:()=>up({phase:'exam_intro',confirmReset:false}),
       final_results:()=>st.examScores&&up({phase:'final_results',confirmReset:false}),
       safmeds:()=>up({phase:'safmeds',confirmReset:false}),

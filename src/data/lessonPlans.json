@@ -1,0 +1,824 @@
+{
+ "Behaviorism and Philosophical Foundations": [
+  {
+   "lead": "Prediction is not control, and only systematic experimental manipulation demonstrates that an independent variable is responsible for behavior change.",
+   "beats": [
+    [
+     "The three goals are interrelated.",
+     1
+    ],
+    [
+     "Only manipulation demonstrates causation.",
+     1
+    ],
+    [
+     "Correlation is not prediction.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Philosophic doubt means questioning all claims with evidence, including your own, not being uncertain about established science.",
+   "beats": [
+    [
+     "Determinism says behavior has identifiable causes.",
+     2
+    ],
+    [
+     "Empiricism requires systematic observation.",
+     1
+    ],
+    [
+     "Parsimony tries the simplest explanation first.",
+     1
+    ],
+    [
+     "Philosophic doubt keeps conclusions open to revision.",
+     1
+    ],
+    [
+     "Doubt is a stance, not uncertainty.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Radical behaviorism accepts private events as behavior to be explained, never as causes that explain behavior.",
+   "beats": [
+    [
+     "Private events are behavior too.",
+     1
+    ],
+    [
+     "Private events also need environmental explanation.",
+     1
+    ],
+    [
+     "Hypothetical constructs do not explain behavior.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Each dimension sets a specific test, and the exam targets Applied, Technological, Conceptually Systematic, Effective, and Generality.",
+   "beats": [
+    [
+     "Seven features define applied behavior analysis.",
+     1
+    ],
+    [
+     "Applied means socially significant behavior.",
+     1
+    ],
+    [
+     "Technological means described well enough to replicate.",
+     1
+    ],
+    [
+     "Conceptually systematic ties procedures to principles.",
+     1
+    ],
+    [
+     "Effective means meaningful improvement.",
+     1
+    ],
+    [
+     "Generality spans settings, people, times, and behaviors.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Concepts and Principles": [
+  {
+   "lead": "MOs change how much a reinforcer is worth, while SDs only signal that reinforcement is available.",
+   "beats": [
+    [
+     "MOs alter reinforcer value and behavior frequency.",
+     1
+    ],
+    [
+     "SDs signal availability, not value.",
+     1
+    ],
+    [
+     "Food deprivation is an MO, not an SD.",
+     1
+    ],
+    [
+     "Do not call an MO an SD.",
+     1
+    ],
+    [
+     "Both increase responding by different mechanisms.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Each basic schedule produces a signature response pattern, and variable ratio yields the highest, steadiest rates.",
+   "beats": [
+    [
+     "Fixed ratio brings high rates and pauses.",
+     1
+    ],
+    [
+     "Variable ratio resists extinction most.",
+     1
+    ],
+    [
+     "Fixed interval produces a scalloped pattern.",
+     1
+    ],
+    [
+     "Variable interval gives moderate, steady rates.",
+     1
+    ],
+    [
+     "Thinner schedules do not always raise rates.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Because the behavior produces its own reinforcer, others cannot withhold it, so ignoring will not decrease it.",
+   "beats": [
+    [
+     "The behavior produces its own reinforcer.",
+     1
+    ],
+    [
+     "High rates in the alone condition identify it.",
+     1
+    ],
+    [
+     "Others cannot withhold the reinforcer.",
+     1
+    ],
+    [
+     "Treatment matches, competes with, or blocks stimulation.",
+     1
+    ],
+    [
+     "Ignoring will not decrease it.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Extinction is function-specific, and spontaneous recovery is a temporary return that does not indicate treatment failure.",
+   "beats": [
+    [
+     "Extinction withholds the maintaining reinforcer.",
+     1
+    ],
+    [
+     "Expect a burst, aggression, and emotional behavior.",
+     1
+    ],
+    [
+     "Spontaneous recovery is not treatment failure.",
+     1
+    ],
+    [
+     "The procedure must match the maintaining function.",
+     3
+    ]
+   ]
+  }
+ ],
+ "Measurement, Data Display, and Interpretation": [
+  {
+   "lead": "Partial interval overestimates, whole interval underestimates, and momentary time sampling is the least biased discontinuous method.",
+   "beats": [
+    [
+     "Continuous measurement captures every occurrence.",
+     1
+    ],
+    [
+     "Discontinuous methods sample behavior.",
+     1
+    ],
+    [
+     "Partial interval overestimates behavior.",
+     1
+    ],
+    [
+     "Whole interval underestimates behavior.",
+     1
+    ],
+    [
+     "Momentary time sampling is least biased.",
+     1
+    ],
+    [
+     "Choose measurement by need, behavior, and error.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "High IOA shows that observers agree, not that the measurement is valid.",
+   "beats": [
+    [
+     "IOA is evidence of measurement reliability.",
+     1
+    ],
+    [
+     "Divide the smaller count by the larger.",
+     1
+    ],
+    [
+     "Eighty percent is the usual minimum.",
+     1
+    ],
+    [
+     "Agreement does not guarantee validity.",
+     1
+    ],
+    [
+     "Collect IOA across conditions, phases, and time.",
+     1
+    ],
+    [
+     "Low-rate behavior can inflate IOA.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Level, trend, variability, and latency of change guide visual analysis, and a baseline already trending down threatens internal validity.",
+   "beats": [
+    [
+     "Four characteristics guide visual analysis.",
+     1
+    ],
+    [
+     "Strong evidence shows stable, separated phases.",
+     1
+    ],
+    [
+     "A decreasing baseline trend is a confound.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Without high treatment integrity, an absence of behavior change tells you nothing about whether the procedure works.",
+   "beats": [
+    [
+     "Integrity means implemented as designed.",
+     1
+    ],
+    [
+     "Low integrity leaves the intervention untested.",
+     1
+    ],
+    [
+     "Social validity asks about acceptability and meaning.",
+     1
+    ],
+    [
+     "Integrity decides how to read no change.",
+     2
+    ],
+    [
+     "Low social validity predicts poor maintenance.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Experimental Design": [
+  {
+   "lead": "History is a discrete external event and maturation is gradual developmental change, and the exam treats them as separate threats.",
+   "beats": [
+    [
+     "Internal validity credits the independent variable.",
+     1
+    ],
+    [
+     "History, maturation, testing, and instrumentation are threats.",
+     1
+    ],
+    [
+     "Replication controls most threats except history.",
+     1
+    ],
+    [
+     "History is discrete, maturation is gradual.",
+     2
+    ]
+   ]
+  },
+  {
+   "lead": "Reversal designs show control through replicated effects, but irreversible or dangerous behaviors make withdrawal inappropriate.",
+   "beats": [
+    [
+     "Behavior tracks introduction and withdrawal.",
+     1
+    ],
+    [
+     "Replicated effects give strong causal evidence.",
+     1
+    ],
+    [
+     "Irreversible or dangerous behaviors rule it out.",
+     1
+    ],
+    [
+     "Keep reversal phases to the minimum length.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Control is shown when behavior changes only when and where the intervention is introduced across staggered tiers.",
+   "beats": [
+    [
+     "Introduction of the intervention is staggered.",
+     1
+    ],
+    [
+     "Change appears only where intervention is introduced.",
+     1
+    ],
+    [
+     "Early change in all tiers implicates history.",
+     1
+    ],
+    [
+     "Short baselines prevent evaluation of stability.",
+     1
+    ],
+    [
+     "Functionally related behaviors can change together.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Divergent data paths show a difference between conditions, and counterbalancing guards against carryover or sequence effects.",
+   "beats": [
+    [
+     "Conditions alternate rapidly for one participant.",
+     1
+    ],
+    [
+     "Comparison is efficient and suits brief experiments.",
+     1
+    ],
+    [
+     "Counterbalance order to limit carryover.",
+     2
+    ],
+    [
+     "Divergence shows a difference, overlap does not.",
+     2
+    ]
+   ]
+  }
+ ],
+ "Ethical and Professional Issues": [
+  {
+   "lead": "Multiple relationships call for individualized evaluation of whether professional judgment is impaired, not blanket rules.",
+   "beats": [
+    [
+     "The Code names four areas of responsibility.",
+     1
+    ],
+    [
+     "Section 1.06 guards objectivity and prevents exploitation.",
+     1
+    ],
+    [
+     "Not every personal connection is prohibited.",
+     1
+    ],
+    [
+     "Gray areas need individualized evaluation.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Consent cannot override the Ethics Code, and the BCBA still advocates for the client independent of caregiver preference.",
+   "beats": [
+    [
+     "Valid consent has four requirements.",
+     1
+    ],
+    [
+     "Consent cannot override ethical obligations.",
+     1
+    ],
+    [
+     "Advocate for the client despite caregiver consent.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Start informally when appropriate and safe, then escalate, reserving immediate BACB reports for serious client harm or fraud.",
+   "beats": [
+    [
+     "The response moves through three steps.",
+     1
+    ],
+    [
+     "Serious harm or fraud warrants immediate reporting.",
+     1
+    ],
+    [
+     "Not every concern goes straight to the BACB.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Competence comes from education, training, and supervised experience, and must be expanded before serving a new population independently.",
+   "beats": [
+    [
+     "A manual or workshop is not competence.",
+     1
+    ],
+    [
+     "Seek training and supervision before expanding.",
+     1
+    ],
+    [
+     "Telehealth requires three areas of competence.",
+     1
+    ],
+    [
+     "Practicing outside competence is an immediate violation.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Behavior Assessment": [
+  {
+   "lead": "Indirect and descriptive methods only generate hypotheses, and only an experimental functional analysis confirms a functional relationship.",
+   "beats": [
+    [
+     "Assessment moves from indirect to experimental.",
+     1
+    ],
+    [
+     "Only functional analysis confirms functional relationships.",
+     1
+    ],
+    [
+     "Descriptive correlations are not functional relationships.",
+     1
+    ],
+    [
+     "Weigh rigor against feasibility and risk.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Undifferentiated results usually point to poorly differentiated conditions, so verify the conditions before concluding multiple functions.",
+   "beats": [
+    [
+     "Each standard condition has a specific purpose.",
+     1
+    ],
+    [
+     "Undifferentiated results rarely mean multiple functions.",
+     1
+    ],
+    [
+     "Verify the conditions before concluding.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "A preferred stimulus is not a reinforcer until a reinforcer assessment shows it increases behavior when delivered contingently.",
+   "beats": [
+    [
+     "Preference assessments establish a hierarchy.",
+     1
+    ],
+    [
+     "Preferred stimuli can fail as reinforcers.",
+     2
+    ],
+    [
+     "Reinforcer assessments test the effect on behavior.",
+     1
+    ],
+    [
+     "Investigate contextual MOs when reinforcers fail.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Social validity examines goals, procedures, and outcomes, and low acceptability undermines maintenance even when an intervention is technically effective.",
+   "beats": [
+    [
+     "Social validity covers goals, procedures, and outcomes.",
+     1
+    ],
+    [
+     "Ask clients, caregivers, and community members.",
+     1
+    ],
+    [
+     "Unacceptable procedures will not be used consistently.",
+     1
+    ],
+    [
+     "Assess before and after treatment.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Behavior-Change Procedures": [
+  {
+   "lead": "Prompt dependency is prevented by fading to natural cues and reinforcing unprompted responses more richly than prompted ones.",
+   "beats": [
+    [
+     "Most-to-least prompting prevents errors.",
+     1
+    ],
+    [
+     "Least-to-most prompting reveals independent ability.",
+     1
+    ],
+    [
+     "Prompts can take exclusive stimulus control.",
+     1
+    ],
+    [
+     "Fade to natural cues and reinforce independence.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "DRO reinforces only the absence of behavior, while DRA and DRI build a specific behavior and address function.",
+   "beats": [
+    [
+     "DRO reinforces absence of the target behavior.",
+     1
+    ],
+    [
+     "DRI reinforces an incompatible behavior.",
+     1
+    ],
+    [
+     "DRA reinforces an alternative behavior.",
+     1
+    ],
+    [
+     "DRL reinforces a low rate.",
+     1
+    ],
+    [
+     "DRA and DRI are preferred for most cases.",
+     2
+    ],
+    [
+     "DRO is not FCT.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "The chaining formats differ in which steps the client performs independently, and backward chaining always ends with task completion.",
+   "beats": [
+    [
+     "Forward starts first, backward starts last.",
+     1
+    ],
+    [
+     "Total task attempts every step each session.",
+     1
+    ],
+    [
+     "Backward chaining maintains motivation through completion.",
+     1
+    ],
+    [
+     "Check reinforcers, prompts, and step order.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Generalization must be programmed, because reaching criterion in one setting does not ensure performance in others.",
+   "beats": [
+    [
+     "Generalization does not occur automatically.",
+     1
+    ],
+    [
+     "Four strategies program for transfer.",
+     1
+    ],
+    [
+     "Criterion in one setting is not enough.",
+     1
+    ],
+    [
+     "Assess generalization and program for deficits.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Selecting and Implementing Interventions": [
+  {
+   "lead": "Restrictiveness is measured by limits on the client's freedom, and LRA never requires starting low when behavior is dangerous.",
+   "beats": [
+    [
+     "Choose the least intrusive effective intervention.",
+     1
+    ],
+    [
+     "Restrictiveness means limits on freedom.",
+     1
+    ],
+    [
+     "Reinforcement systems can be highly restrictive.",
+     1
+    ],
+    [
+     "Dangerous behavior may warrant intensive procedures.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Examine integrity data before judging an intervention, because low integrity means the procedure was never adequately tested.",
+   "beats": [
+    [
+     "Monitoring documents implementation as designed.",
+     1
+    ],
+    [
+     "Low integrity leaves the procedure untested.",
+     1
+    ],
+    [
+     "Check integrity before calling it ineffective.",
+     1
+    ],
+    [
+     "Identify which components produced the change.",
+     1
+    ],
+    [
+     "Monitor beyond formal observations.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Treatment must match the maintaining reinforcer, because function-mismatched procedures are ineffective and potentially harmful.",
+   "beats": [
+    [
+     "Match treatment to the maintaining reinforcer.",
+     1
+    ],
+    [
+     "Attention calls for extinction, FCT, and DRA.",
+     1
+    ],
+    [
+     "Escape calls for escape extinction and FCT.",
+     1
+    ],
+    [
+     "Tangible adds delay and denial tolerance training.",
+     1
+    ],
+    [
+     "Automatic calls for matched stimulation and blocking.",
+     1
+    ],
+    [
+     "Mismatched procedures can cause harm.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Ethical discharge fades services systematically, avoiding both unnecessary continuation and abrupt termination.",
+   "beats": [
+    [
+     "Fade services rather than terminate abruptly.",
+     1
+    ],
+    [
+     "Discharge planning has five components.",
+     1
+    ],
+    [
+     "Unneeded services and abandonment are both errors.",
+     2
+    ],
+    [
+     "The Ethics Code requires continuity of care.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Personnel Supervision and Management": [
+  {
+   "lead": "BST is incomplete without behavioral rehearsal and must be repeated until the supervisee meets competency criteria.",
+   "beats": [
+    [
+     "BST has four components.",
+     1
+    ],
+    [
+     "Rehearsal turns knowledge into performance.",
+     1
+    ],
+    [
+     "Written feedback alone is a supervisory error.",
+     1
+    ],
+    [
+     "Repeat BST until criteria are met.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Assess why performance is poor before correcting it, since skills deficits need training and motivation deficits need changed consequences.",
+   "beats": [
+    [
+     "Assess before taking corrective action.",
+     1
+    ],
+    [
+     "Separate skills deficits from motivation deficits.",
+     2
+    ],
+    [
+     "Environmental variables can maintain poor performance.",
+     1
+    ],
+    [
+     "Improvement plans follow functional assessment.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Supervisors assess cultural factors proactively and continuously, without assuming that cultural match guarantees competence.",
+   "beats": [
+    [
+     "Assess how culture affects supervisee work.",
+     1
+    ],
+    [
+     "Adapt communication, examples, and workplace practices.",
+     1
+    ],
+    [
+     "Cultural match does not guarantee competence.",
+     1
+    ],
+    [
+     "Cultural assessment is an ongoing responsibility.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Judge supervision by outcomes such as supervisee skill acquisition and client progress, not by hours or meetings delivered.",
+   "beats": [
+    [
+     "Use data, not subjective impression.",
+     1
+    ],
+    [
+     "Track competency, outcomes, retention, and compliance.",
+     1
+    ],
+    [
+     "Surveys alone are insufficient.",
+     1
+    ],
+    [
+     "Measure outcomes, not process.",
+     1
+    ],
+    [
+     "Supervisee integrity reflects supervisory effectiveness.",
+     1
+    ]
+   ]
+  }
+ ]
+}
