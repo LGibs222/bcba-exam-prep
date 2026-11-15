@@ -39,13 +39,14 @@ export function DiagramHost({ media, step, focus }) {
 }
 
 // ── generic diagrams ────────────────────────────────────────────────────────
-// Ordered sequence: numbered items revealed left to right.
-const seq = (items, axis) => function Sequence({ step, focus }) {
+// Ordered sequence: numbered items revealed left to right. Pass plain = true
+// for a parallel set with no inherent order (items are not numbered).
+const seq = (items, axis, plain) => function Sequence({ step, focus }) {
   return (
     <div className="lp-seq" style={{ '--n': items.length }} role="img" aria-label={items.map((it, i) => `${i + 1}. ${it[0]}`).join('. ')}>
       {items.map(([t, s], i) => (
         <div key={i} className={'lp-seq-i' + (i < step ? ' on' : '') + (focus && !focus.includes(i) ? ' dim' : '')} style={{ transitionDelay: `${i * 90}ms` }}>
-          <b>{String(i + 1).padStart(2, '0')}</b><span className="t">{t}</span>{s && <span className="s">{s}</span>}
+          {!plain && <b>{String(i + 1).padStart(2, '0')}</b>}<span className="t">{t}</span>{s && <span className="s">{s}</span>}
         </div>
       ))}
       {axis && <div className={'lp-axis' + (step >= items.length ? ' on' : '')}><span>{axis[0]}</span><i /><span>{axis[1]}</span></div>}
@@ -91,7 +92,106 @@ void base, seq, cmp, bars
 // Module-name constants go here, one per module that has media:
 //   const LAW = 'Special Education Law & Policy'
 
+const FOUND = 'Behaviorism and Philosophical Foundations'
+const CP = 'Concepts and Principles'
+const MEAS = 'Measurement, Data Display, and Interpretation'
+const EXP = 'Experimental Design'
+const ETH = 'Ethical and Professional Issues'
+const ASSESS = 'Behavior Assessment'
+const BCP = 'Behavior-Change Procedures'
+const SEL = 'Selecting and Implementing Interventions'
+const SUP = 'Personnel Supervision and Management'
+
 export const LESSON_MEDIA = {
+  [`${FOUND}::The Goals of Behavior Analysis: Description, Prediction, Control`]: {
+    Diagram: seq([
+      ['Description', 'Accurate measurement of behavior'],
+      ['Prediction', 'Forecasting behavior from identified conditions'],
+      ['Control', 'Manipulating variables to show functional relationships'],
+    ]),
+    steps: [3, 3, null], focus: [null, [1, 2], null], finalStep: 3,
+  },
+  [`${CP}::Motivating Operations vs. Discriminative Stimuli: A Critical Distinction`]: {
+    Diagram: cmp([
+      ['Motivating operation', ['Alters the value of reinforcers', 'Alters the frequency of behavior that produced them', 'Food deprivation increases the value of food']],
+      ['Discriminative stimulus', ['Signals the availability of reinforcement', "Does not change the reinforcer's value", 'A lunchroom sign signals that food is available']],
+    ]),
+    steps: [1, 2, 2, 2, 2], finalStep: 2,
+  },
+  [`${MEAS}::Continuous vs. Discontinuous Measurement: Choosing the Right Tool`]: {
+    Diagram: cmp([
+      ['Partial interval', ['Any occurrence in the interval is scored, even if brief', 'Systematically overestimates behavior']],
+      ['Whole interval', ['Behavior must occur throughout the entire interval', 'Systematically underestimates behavior']],
+      ['Momentary time sampling', ['The least biased discontinuous method']],
+    ]),
+    steps: [null, null, 1, 2, 3, null], finalStep: 3,
+    caption: 'The three discontinuous methods sample behavior rather than capturing it completely.',
+  },
+  [`${MEAS}::Treatment Integrity and Social Validity: Why They Matter for Data Interpretation`]: {
+    Diagram: cmp([
+      ['High integrity, no behavior change', ['Indicates a genuinely ineffective procedure']],
+      ['Low integrity, no behavior change', ['Uninterpretable', 'The procedure was not tested']],
+    ]),
+    steps: [null, null, null, 2, null], finalStep: 2,
+  },
+  [`${ETH}::Addressing Ethical Violations by Colleagues: Graduated Response`]: {
+    Diagram: seq([
+      ['Address informally', 'When appropriate and safe to do so'],
+      ['Formal organizational channels', 'If informal resolution fails or is inappropriate'],
+      ['Report to the BACB', 'Or the relevant regulatory body'],
+    ]),
+    steps: [3, 3, 3], focus: [null, [2], null], finalStep: 3,
+  },
+  [`${ASSESS}::The Assessment Hierarchy: Indirect, Descriptive, and Experimental`]: {
+    Diagram: seq([
+      ['Indirect', 'Interviews, rating scales'],
+      ['Descriptive', 'Direct ABC observation, scatterplots'],
+      ['Experimental functional analysis', 'Systematic manipulation of antecedents and consequences'],
+    ], ['Low experimental rigor', 'Highest rigor']),
+    steps: [3, 3, 3, 3], focus: [null, [2], [1], null], finalStep: 3,
+  },
+  [`${BCP}::Differential Reinforcement: DRO, DRI, DRA, and DRL — Selecting the Right Procedure`]: {
+    Diagram: cmp([
+      ['DRO', ['Reinforces the absence of the target behavior', 'Function-agnostic', 'Does not teach a replacement behavior']],
+      ['DRI', ['Reinforces a behavior physically incompatible with the target']],
+      ['DRA', ['Reinforces an alternative behavior', 'May serve the same function']],
+    ], 'DRA and DRI address function and build skills.'),
+    steps: [1, 2, 3, null, 4, 4], finalStep: 4,
+  },
+  [`${BCP}::Chaining: Forward, Backward, and Total Task — Selecting and Troubleshooting`]: {
+    Diagram: cmp([
+      ['Forward chaining', ['First step taught independently', 'All remaining steps prompted']],
+      ['Backward chaining', ['Last step taught independently', 'All preceding steps prompted', 'Client always completes the chain and receives reinforcement']],
+      ['Total task presentation', ['All steps attempted every session', 'Prompts as needed']],
+    ]),
+    steps: [2, 3, 3, null], finalStep: 3,
+  },
+  [`${SEL}::Function-Based Intervention Selection: Matching Procedure to Maintaining Variable`]: {
+    Diagram: seq([
+      ['Attention', 'Extinction (ignoring), FCT, DRA'],
+      ['Escape', 'Escape extinction, FCT, antecedent modifications'],
+      ['Tangible', 'Extinction, FCT, delay/denial tolerance training'],
+      ['Automatic', 'Matched stimulation NCR, response blocking, environmental enrichment'],
+    ], null, true),
+    steps: [null, 1, 2, 3, 4, 4], finalStep: 4,
+    caption: 'Treatment components matched to each maintaining reinforcer.',
+  },
+  [`${SUP}::Behavioral Skills Training (BST): The Evidence-Based Supervision Model`]: {
+    Diagram: seq([
+      ['Instruction', 'Describe the skill verbally or in writing'],
+      ['Modeling', 'Demonstrate with a client or through role-play'],
+      ['Rehearsal', 'The supervisee practices the skill'],
+      ['Feedback', 'Specific and immediate'],
+    ]),
+    steps: [4, 4, null, 4], focus: [null, [2], null, null], finalStep: 4,
+  },
+  [`${SUP}::Functional Assessment of Supervisee Performance Problems`]: {
+    Diagram: cmp([
+      ['Skills deficit', ['Does not know how', 'Requires training (BST)']],
+      ['Motivation deficit', ['Knows how but does not perform consistently', 'Requires altering the consequence conditions', 'Reinforcement, monitoring']],
+    ]),
+    steps: [null, 2, null, null], finalStep: 2,
+  },
 }
 
 export const mediaFor = (domain, title) => LESSON_MEDIA[`${domain}::${title}`] || null
