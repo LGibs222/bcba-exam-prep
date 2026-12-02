@@ -65,7 +65,7 @@ export const LESSONS = {
    "beats": [
     {
      "head": "Seven features define applied behavior analysis.",
-     "text": "The ABAB acronym (Applied, Behavioral, Analytic, Technological, Conceptually Systematic, Effective, Generality) describes the defining features of applied behavior analysis."
+     "text": "The seven dimensions (Applied, Behavioral, Analytic, Technological, Conceptually Systematic, Effective, Generality) describe the defining features of applied behavior analysis."
     },
     {
      "head": "Applied means socially significant behavior.",
@@ -137,7 +137,7 @@ export const LESSONS = {
     },
     {
      "head": "Thinner schedules do not always raise rates.",
-     "text": "A common misconception is that 'thinner' schedules always produce higher rates — VR produces higher rates than FR, but FI produces lower rates than FR despite delivering the same ratio of responses to reinforcers."
+     "text": "A common misconception is that 'thinner' schedules always produce higher rates — VR produces higher rates than FR, but FI produces lower rates than FR because an interval schedule reinforces only the first response after the interval ends, so responding faster does not earn reinforcement sooner."
     }
    ]
   },
@@ -502,7 +502,7 @@ export const LESSONS = {
    "beats": [
     {
      "head": "Preference assessments establish a hierarchy.",
-     "text": "Preference assessments (single stimulus, paired stimulus, MSWR, free operant) identify stimuli the client selects or engages with most, establishing a preference hierarchy."
+     "text": "Preference assessments (single stimulus, paired stimulus, MSWO, free operant) identify stimuli the client selects or engages with most, establishing a preference hierarchy."
     },
     {
      "head": "Preferred stimuli can fail as reinforcers.",

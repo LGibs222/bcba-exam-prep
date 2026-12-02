@@ -16,7 +16,7 @@ export const MODULES = {
       },
       {
         "title": "The Seven Dimensions of ABA (Baer, Wolf, and Risley, 1968)",
-        "body": "The ABAB acronym (Applied, Behavioral, Analytic, Technological, Conceptually Systematic, Effective, Generality) describes the defining features of applied behavior analysis. Exam-critical distinctions: Applied targets socially significant behaviors, not laboratory curiosities. Technological requires sufficient description for replication. Conceptually systematic means procedures are grounded in and explained by behavioral principles — not just any empirically supported procedure qualifies. Effective requires meaningful, socially significant improvement — statistical significance is insufficient. Generality demands behavior change across settings, people, times, and behaviors."
+        "body": "The seven dimensions (Applied, Behavioral, Analytic, Technological, Conceptually Systematic, Effective, Generality) describe the defining features of applied behavior analysis. Exam-critical distinctions: Applied targets socially significant behaviors, not laboratory curiosities. Technological requires sufficient description for replication. Conceptually systematic means procedures are grounded in and explained by behavioral principles — not just any empirically supported procedure qualifies. Effective requires meaningful, socially significant improvement — statistical significance is insufficient. Generality demands behavior change across settings, people, times, and behaviors."
       }
     ],
     "practice": [
@@ -86,7 +86,7 @@ export const MODULES = {
       },
       {
         "title": "Reinforcement Schedules and Their Behavioral Characteristics",
-        "body": "Fixed ratio schedules produce high rates with post-reinforcement pauses proportional to the ratio requirement. Variable ratio schedules produce the highest, steadiest rates with minimal pausing and greatest resistance to extinction — this is why gambling is so resistant to stopping. Fixed interval schedules produce a 'scalloped' pattern: pausing after reinforcement followed by acceleration as the interval end approaches. Variable interval schedules produce moderate, steady rates. A common misconception is that 'thinner' schedules always produce higher rates — VR produces higher rates than FR, but FI produces lower rates than FR despite delivering the same ratio of responses to reinforcers."
+        "body": "Fixed ratio schedules produce high rates with post-reinforcement pauses proportional to the ratio requirement. Variable ratio schedules produce the highest, steadiest rates with minimal pausing and greatest resistance to extinction — this is why gambling is so resistant to stopping. Fixed interval schedules produce a 'scalloped' pattern: pausing after reinforcement followed by acceleration as the interval end approaches. Variable interval schedules produce moderate, steady rates. A common misconception is that 'thinner' schedules always produce higher rates — VR produces higher rates than FR, but FI produces lower rates than FR because an interval schedule reinforces only the first response after the interval ends, so responding faster does not earn reinforcement sooner."
       },
       {
         "title": "Automatic Reinforcement: Identification, Treatment, and Common Misconceptions",
@@ -402,7 +402,7 @@ export const MODULES = {
       },
       {
         "title": "Preference Assessments: Preference vs. Reinforcing Function",
-        "body": "Preference assessments (single stimulus, paired stimulus, MSWR, free operant) identify stimuli the client selects or engages with most, establishing a preference hierarchy. Critical distinction: preference does NOT equal reinforcing function. A stimulus ranked as highly preferred may fail to function as a reinforcer if the motivating operation for it is weak (satiation), if it is not contingently delivered, or if it is freely available in the natural environment. Reinforcer assessments systematically test whether preferred stimuli actually increase the future frequency of behavior when delivered contingently. High-preference stimuli that fail to function as reinforcers require investigation of contextual MOs."
+        "body": "Preference assessments (single stimulus, paired stimulus, MSWO, free operant) identify stimuli the client selects or engages with most, establishing a preference hierarchy. Critical distinction: preference does NOT equal reinforcing function. A stimulus ranked as highly preferred may fail to function as a reinforcer if the motivating operation for it is weak (satiation), if it is not contingently delivered, or if it is freely available in the natural environment. Reinforcer assessments systematically test whether preferred stimuli actually increase the future frequency of behavior when delivered contingently. High-preference stimuli that fail to function as reinforcers require investigation of contextual MOs."
       },
       {
         "title": "Social Validity Assessment: Goals, Procedures, and Outcomes",
