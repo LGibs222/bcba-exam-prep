@@ -145,7 +145,7 @@
 .lp-bar.on { opacity: 1; } .lp-bar.on.dim { opacity: .34; }
 .lp-bar .lab b { display: block; font-size: 14px; font-weight: 800; line-height: 1.2; }
 .lp-bar .lab span { font-size: 12px; color: var(--muted); line-height: 1.3; }
-.lp-bar .trk { display: flex; align-items: center; gap: 10px; }
+.lp-bar .trk { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; }
 .lp-bar .trk i { display: block; height: 22px; min-width: 3px; background: var(--gold); border-radius: 2px; transition: width 1s var(--ease); }
 .lp-bar .trk em { font-style: normal; font-size: 13px; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
@@ -158,7 +158,7 @@
   .lp-terms { grid-template-columns: 1fr; }
   .lp-seq { grid-template-columns: 1fr 1fr; gap: 0 12px; } .lp-seq-i { padding: 9px 0 6px; } .lp-seq-i .s { display: none; } .lp-seq-i .t { font-size: 13.5px; }
   .lp-cmp { grid-template-columns: 1fr; } .lp-cmp-c + .lp-cmp-c { margin-top: 14px; } .lp-cmp-c li { padding: 5px 0; font-size: 13px; }
-  .lp-bar { grid-template-columns: 118px 1fr; gap: 10px; } .lp-bar .lab span { display: none; }
+  .lp-bar { grid-template-columns: 118px 1fr; gap: 10px; } .lp-bar .lab span { display: none; } .lp-bar .trk { grid-template-columns: 1fr; gap: 4px; }
   .lp-foot { gap: 10px; } .lp-meta, .lp-track { display: none; } .lp-player { justify-content: center; }
   .lp-nav { padding: 11px 18px; }
 }
