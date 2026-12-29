@@ -192,6 +192,74 @@ export const LESSON_MEDIA = {
     ]),
     steps: [null, 2, null, null], finalStep: 2,
   },
+  [`${CP}::Behavior, Response, and Response Class: Instance vs. Group`]: {
+    Diagram: seq([
+      ['Response', 'One single instance of behavior'],
+      ['Functional response class', 'Members produce the same effect on the environment'],
+      ['Topographical response class', 'Members share the same form'],
+    ], null, true),
+    steps: [null, 3, 3, 3, 3], focus: [null, [0], [1, 2], [1], null], finalStep: 3,
+  },
+  [`${CP}::Unconditioned, Conditioned, and Generalized Reinforcers`]: {
+    Diagram: seq([
+      ['Unconditioned', 'Works without any learning history'],
+      ['Conditioned', 'Gains its effect through pairing'],
+      ['Generalized conditioned', 'Paired with many different reinforcers'],
+    ], null, true),
+    steps: [3, 3, 3, 3, 3, 3], focus: [[0], [1], [2], [1], [1, 2], null], finalStep: 3,
+  },
+  [`${CP}::Compound Schedules: Concurrent, Multiple, Mixed, and Chained`]: {
+    Diagram: seq([
+      ['Concurrent', 'Options available at the same time'],
+      ['Multiple', 'Components alternate, each with its own signal'],
+      ['Mixed', 'Components alternate, with no signal'],
+      ['Chained', 'Fixed order, main reinforcer after the last one'],
+    ], null, true),
+    steps: [null, 4, 4, 4, 4, 4], focus: [null, [0], [1], [2], [3], null], finalStep: 4,
+  },
+  [`${CP}::Multiple Control in Verbal Behavior: Convergent and Divergent`]: {
+    Diagram: cmp([
+      ['Convergent', ['Several variables strengthen a single response', 'Hunger, the apple, and the question all evoke "apple"']],
+      ['Divergent', ['One variable strengthens several responses', '"Winter" may strengthen "snow," "cold," and "boots"']],
+    ]),
+    steps: [null, 1, 2, 2, null], finalStep: 2,
+  },
+  [`${CP}::Behavioral Momentum: Why Some Behavior Persists`]: {
+    Diagram: cmp([
+      ['Response rate', ['Like velocity', 'Depends mainly on the contingency between response and reinforcer']],
+      ['Resistance to change', ['Like mass', 'Depends mainly on how much reinforcement was delivered in that context']],
+    ]),
+    steps: [null, 2, 2, 2, null, null, null], finalStep: 2,
+  },
+  [`${CP}::The Matching Law: Behavior as Choice`]: {
+    Diagram: bars([
+      ['One response', '40 of every 50 reinforcers', 80, 'about 80% of responding'],
+      ['All other responses', '10 of every 50 reinforcers', 20, 'about 20% of responding'],
+    ]),
+    steps: [null, 2, 2, null, null, null], finalStep: 2,
+  },
+  [`${CP}::Imitation vs. Observational Learning`]: {
+    Diagram: cmp([
+      ['Imitation', ['Same form as the model', 'Follows the model closely in time', 'The model is the controlling variable']],
+      ['Observational learning', ['Depends on what someone did and what happened as a result', 'Does not require the same form', 'The change can appear much later']],
+    ]),
+    steps: [1, 1, 2, 2, null, null], finalStep: 2,
+  },
+  [`${BCP}::Trial-Based vs. Free-Operant Procedures`]: {
+    Diagram: cmp([
+      ['Trial-based', ['The instructor controls each opportunity', 'Suits new discriminations and rare skills', 'Measure: percentage correct']],
+      ['Free operant', ['The learner can respond at any time and pace', 'Suits fluency, initiation, and everyday use', 'Measure: rate']],
+    ]),
+    steps: [1, 2, 2, 2, 2, null], finalStep: 2,
+  },
+  [`${BCP}::Teaching for Emergent Relations and Generative Performance`]: {
+    Diagram: seq([
+      ['Taught: A to B, A to C', 'Trained directly'],
+      ['Symmetry: B to A, C to A', 'Reversed relations, not trained'],
+      ['Equivalence: B to C, C to B', 'Never paired in training'],
+    ], null, true),
+    steps: [null, 1, 3, null, null, null, null], finalStep: 3,
+  },
 }
 
 export const mediaFor = (domain, title) => LESSON_MEDIA[`${domain}::${title}`] || null

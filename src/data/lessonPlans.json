@@ -185,6 +185,292 @@
      3
     ]
    ]
+  },
+  {
+   "lead": "A response is one instance, and a response class is a group that shares an effect or a form.",
+   "beats": [
+    [
+     "Behavior is what a living organism does.",
+     2
+    ],
+    [
+     "A response is one instance.",
+     1
+    ],
+    [
+     "A response class shares a feature.",
+     3
+    ],
+    [
+     "Different forms can share one function.",
+     1
+    ],
+    [
+     "Do not group by appearance alone.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "A stimulus is one energy change, and a stimulus class is a group that shares form, timing, or function.",
+   "beats": [
+    [
+     "A stimulus is an energy change.",
+     1
+    ],
+    [
+     "Describe it by form, timing, or effect.",
+     1
+    ],
+    [
+     "A stimulus class shares an element.",
+     1
+    ],
+    [
+     "Feature classes share physical properties.",
+     1
+    ],
+    [
+     "Arbitrary classes share a response.",
+     1
+    ],
+    [
+     "Members do not have to look alike.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Ask where the reinforcer got its effect: no learning, pairing with a reinforcer, or pairing with many.",
+   "beats": [
+    [
+     "Unconditioned reinforcers need no learning.",
+     1
+    ],
+    [
+     "Conditioned reinforcers come from pairing.",
+     1
+    ],
+    [
+     "Generalized reinforcers come from many pairings.",
+     2
+    ],
+    [
+     "One backup is not generalized.",
+     1
+    ],
+    [
+     "Effects fade when pairing stops.",
+     1
+    ],
+    [
+     "Classify by origin, not strength.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "A punisher is identified by a decrease in behavior and classified by where that effect came from.",
+   "beats": [
+    [
+     "The effect defines the punisher.",
+     1
+    ],
+    [
+     "Unconditioned punishers need no learning.",
+     1
+    ],
+    [
+     "Conditioned punishers come from pairing.",
+     1
+    ],
+    [
+     "Generalized punishers come from many pairings.",
+     1
+    ],
+    [
+     "Unpaired punishers weaken.",
+     1
+    ],
+    [
+     "Unpleasant does not mean punishing.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Three questions separate the four schedules: together or in turn, one reinforcer or several, and signaled or not.",
+   "beats": [
+    [
+     "Compound schedules combine basic schedules.",
+     1
+    ],
+    [
+     "Concurrent means a choice.",
+     1
+    ],
+    [
+     "Multiple schedules are signaled.",
+     1
+    ],
+    [
+     "Mixed schedules are not signaled.",
+     1
+    ],
+    [
+     "Chained schedules pay off at the end.",
+     1
+    ],
+    [
+     "Ask three questions in order.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Maintenance is the trained behavior lasting over time after part or all of the intervention is gone.",
+   "beats": [
+    [
+     "Behavior continues after intervention ends.",
+     1
+    ],
+    [
+     "Maintenance is about time.",
+     1
+    ],
+    [
+     "New settings and forms are generalization.",
+     1
+    ],
+    [
+     "Performance during the program does not count.",
+     1
+    ],
+    [
+     "Probe after components are withdrawn.",
+     1
+    ],
+    [
+     "Thin reinforcement and use natural reinforcers.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Convergent control is many variables to one response, and divergent control is one variable to many responses.",
+   "beats": [
+    [
+     "Most verbal behavior has several causes.",
+     1
+    ],
+    [
+     "Convergent: many variables, one response.",
+     2
+    ],
+    [
+     "Divergent: one variable, many responses.",
+     2
+    ],
+    [
+     "A correct response can mislead.",
+     1
+    ],
+    [
+     "Add control, then fade it.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Response rate and persistence are separate, and persistence grows with the amount of reinforcement in the context.",
+   "beats": [
+    [
+     "Momentum is about persistence.",
+     1
+    ],
+    [
+     "Rate is velocity, resistance is mass.",
+     1
+    ],
+    [
+     "Contingency drives response rate.",
+     1
+    ],
+    [
+     "Reinforcement in the context drives resistance.",
+     1
+    ],
+    [
+     "Rich contexts produce persistence.",
+     1
+    ],
+    [
+     "It can work against treatment.",
+     1
+    ],
+    [
+     "High-p sequences apply the idea.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "The share of behavior follows the share of reinforcement, so treatment can work by enriching the alternative.",
+   "beats": [
+    [
+     "Responding matches reinforcement.",
+     1
+    ],
+    [
+     "Calculate the share.",
+     1
+    ],
+    [
+     "Relative reinforcement is what matters.",
+     1
+    ],
+    [
+     "Schedule type changes the pattern.",
+     2
+    ],
+    [
+     "Quality, amount, delay, and effort count.",
+     1
+    ],
+    [
+     "Enrich the alternative.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Imitation is controlled by the model, and observational learning also depends on the consequences the model received.",
+   "beats": [
+    [
+     "Imitation copies form, right away.",
+     1
+    ],
+    [
+     "The model must control the response.",
+     1
+    ],
+    [
+     "Observational learning uses observed consequences.",
+     1
+    ],
+    [
+     "Form and timing can differ.",
+     2
+    ],
+    [
+     "It builds on simpler skills.",
+     1
+    ],
+    [
+     "Learning from a peer is not always imitation.",
+     1
+    ]
+   ]
   }
  ],
  "Measurement, Data Display, and Interpretation": [
@@ -628,6 +914,167 @@
     ],
     [
      "Assess generalization and program for deficits.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Choose the consequence from data, set an early win, thin the schedule, and judge the result by the behavior.",
+   "beats": [
+    [
+     "The behavior must increase.",
+     1
+    ],
+    [
+     "Positive adds, negative removes.",
+     1
+    ],
+    [
+     "Assess, then deliver immediately.",
+     1
+    ],
+    [
+     "Set the first criterion within reach.",
+     1
+    ],
+    [
+     "Start dense, then thin.",
+     1
+    ],
+    [
+     "Negative reinforcement has a cost.",
+     1
+    ],
+    [
+     "Judge by the data.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "State the behavior, the condition, and the consequence, then make sure the real contingency matches the words.",
+   "beats": [
+    [
+     "Instructions direct, rules describe contingencies.",
+     1
+    ],
+    [
+     "A complete rule has three parts.",
+     1
+    ],
+    [
+     "Keep instructions short and direct.",
+     1
+    ],
+    [
+     "Check that the skill exists.",
+     1
+    ],
+    [
+     "Rules bridge weak or delayed consequences.",
+     1
+    ],
+    [
+     "Rules must match the contingency.",
+     1
+    ],
+    [
+     "Evaluate the change and the follow-through.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Ask who controls the opportunity to respond, then match the procedure and the measure to the goal.",
+   "beats": [
+    [
+     "In trials, the instructor sets the pace.",
+     1
+    ],
+    [
+     "In free operant, the learner does.",
+     1
+    ],
+    [
+     "Use trials for new skills.",
+     1
+    ],
+    [
+     "Use free operant for fluency and initiation.",
+     1
+    ],
+    [
+     "Match the measure to the procedure.",
+     2
+    ],
+    [
+     "Mastery in trials can hide gaps.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Plan for side effects, measure them with the target behavior, and act when they last or spread.",
+   "beats": [
+    [
+     "Procedures have side effects.",
+     1
+    ],
+    [
+     "Extinction can evoke bursts and aggression.",
+     1
+    ],
+    [
+     "Punishment can produce avoidance.",
+     1
+    ],
+    [
+     "Fast thinning causes ratio strain.",
+     1
+    ],
+    [
+     "People and places can become aversive.",
+     1
+    ],
+    [
+     "Is it elicited or maintained?",
+     1
+    ],
+    [
+     "Measure, then decide.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Teach a few well-chosen relations, probe the untrained ones, and check the trained ones first if a probe fails.",
+   "beats": [
+    [
+     "Some correct responses are never taught.",
+     1
+    ],
+    [
+     "Two trained relations can yield four more.",
+     1
+    ],
+    [
+     "Name the emergent relation.",
+     1
+    ],
+    [
+     "Matrix training recombines parts.",
+     1
+    ],
+    [
+     "Vary every component.",
+     1
+    ],
+    [
+     "Probe without teaching the answer.",
+     1
+    ],
+    [
+     "If a probe fails, check training.",
      1
     ]
    ]

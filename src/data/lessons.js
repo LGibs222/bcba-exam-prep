@@ -186,6 +186,292 @@ export const LESSONS = {
      "text": "Critical clinical consideration: extinction is function-specific. Extinction for attention-maintained behavior (ignoring) will inadvertently reinforce escape-maintained behavior. The procedure must match the maintaining function."
     }
    ]
+  },
+  {
+   "lead": "A response is one instance, and a response class is a group that shares an effect or a form.",
+   "beats": [
+    {
+     "head": "Behavior is what a living organism does.",
+     "text": "Behavior is the activity of a living organism, and it includes private events such as thinking. Being moved by an outside force, such as a push or a gust of wind, is not behavior."
+    },
+    {
+     "head": "A response is one instance.",
+     "text": "A response is one single instance of behavior."
+    },
+    {
+     "head": "A response class shares a feature.",
+     "text": "A response class is a group of responses that share a defining feature. The term usually refers to a functional response class, in which the members produce the same effect on the environment. A topographical response class is defined by shared form instead."
+    },
+    {
+     "head": "Different forms can share one function.",
+     "text": "Asking, pointing, and crying look different, but they belong to one functional class if each one produces the same toy."
+    },
+    {
+     "head": "Do not group by appearance alone.",
+     "text": "The common exam error is grouping by appearance when the question asks about function."
+    }
+   ]
+  },
+  {
+   "lead": "A stimulus is one energy change, and a stimulus class is a group that shares form, timing, or function.",
+   "beats": [
+    {
+     "head": "A stimulus is an energy change.",
+     "text": "A stimulus is an energy change that affects an organism through its receptor cells."
+    },
+    {
+     "head": "Describe it by form, timing, or effect.",
+     "text": "Any stimulus can be described by its physical features, by when it occurs relative to behavior, or by its effect on behavior."
+    },
+    {
+     "head": "A stimulus class shares an element.",
+     "text": "A stimulus class is a group of stimuli that share one or more of those elements."
+    },
+    {
+     "head": "Feature classes share physical properties.",
+     "text": "In a feature stimulus class the members look or sound alike in some way, as different breeds of dog do."
+    },
+    {
+     "head": "Arbitrary classes share a response.",
+     "text": "In an arbitrary stimulus class the members evoke the same response without any physical resemblance, as 1/2, 0.5, and 50% do."
+    },
+    {
+     "head": "Members do not have to look alike.",
+     "text": "The common exam error is assuming that members of a stimulus class have to look alike."
+    }
+   ]
+  },
+  {
+   "lead": "Ask where the reinforcer got its effect: no learning, pairing with a reinforcer, or pairing with many.",
+   "beats": [
+    {
+     "head": "Unconditioned reinforcers need no learning.",
+     "text": "An unconditioned reinforcer works without any learning history, as food, water, and warmth do."
+    },
+    {
+     "head": "Conditioned reinforcers come from pairing.",
+     "text": "A conditioned reinforcer starts out neutral and gains its effect through pairing with other reinforcers."
+    },
+    {
+     "head": "Generalized reinforcers come from many pairings.",
+     "text": "A generalized conditioned reinforcer has been paired with many different reinforcers, so it does not depend on motivation for any single one. Money, praise, and tokens with many backup reinforcers are the usual examples."
+    },
+    {
+     "head": "One backup is not generalized.",
+     "text": "A token that buys only one item is a conditioned reinforcer, but it is not a generalized one."
+    },
+    {
+     "head": "Effects fade when pairing stops.",
+     "text": "Conditioned reinforcers can also lose their effect when the pairing stops."
+    },
+    {
+     "head": "Classify by origin, not strength.",
+     "text": "The classification depends on where the effect came from, not on how strong the reinforcer is."
+    }
+   ]
+  },
+  {
+   "lead": "A punisher is identified by a decrease in behavior and classified by where that effect came from.",
+   "beats": [
+    {
+     "head": "The effect defines the punisher.",
+     "text": "A punisher is defined by its effect: the behavior it follows occurs less often in the future."
+    },
+    {
+     "head": "Unconditioned punishers need no learning.",
+     "text": "An unconditioned punisher works without any learning history, as painful stimulation and extremely loud noise do."
+    },
+    {
+     "head": "Conditioned punishers come from pairing.",
+     "text": "A conditioned punisher gains its effect through pairing with other punishers."
+    },
+    {
+     "head": "Generalized punishers come from many pairings.",
+     "text": "A generalized conditioned punisher has been paired with many different punishers, so it works across many motivating conditions, as a reprimand often does."
+    },
+    {
+     "head": "Unpaired punishers weaken.",
+     "text": "A conditioned punisher weakens when it is presented repeatedly without the punishers that established it."
+    },
+    {
+     "head": "Unpleasant does not mean punishing.",
+     "text": "The common exam error is calling a stimulus a punisher because it seems unpleasant, when the behavior has not decreased."
+    }
+   ]
+  },
+  {
+   "lead": "Three questions separate the four schedules: together or in turn, one reinforcer or several, and signaled or not.",
+   "beats": [
+    {
+     "head": "Compound schedules combine basic schedules.",
+     "text": "Compound schedules combine two or more basic schedules of reinforcement."
+    },
+    {
+     "head": "Concurrent means a choice.",
+     "text": "In a concurrent schedule the options are available at the same time, so the learner can choose between them."
+    },
+    {
+     "head": "Multiple schedules are signaled.",
+     "text": "In a multiple schedule the component schedules alternate, and each one has its own signal."
+    },
+    {
+     "head": "Mixed schedules are not signaled.",
+     "text": "A mixed schedule also alternates components, but nothing signals which one is in effect."
+    },
+    {
+     "head": "Chained schedules pay off at the end.",
+     "text": "In a chained schedule the components occur in a fixed order, each with its own signal, and the main reinforcer comes only after the last one."
+    },
+    {
+     "head": "Ask three questions in order.",
+     "text": "To tell them apart, ask whether the options are available together, then whether the main reinforcer comes only at the end, then whether the components are signaled."
+    }
+   ]
+  },
+  {
+   "lead": "Maintenance is the trained behavior lasting over time after part or all of the intervention is gone.",
+   "beats": [
+    {
+     "head": "Behavior continues after intervention ends.",
+     "text": "Response maintenance is the continued performance of a target behavior after some or all of the intervention that produced it has ended."
+    },
+    {
+     "head": "Maintenance is about time.",
+     "text": "The key question is time after intervention, not a new place or a new form of the behavior."
+    },
+    {
+     "head": "New settings and forms are generalization.",
+     "text": "Performing the skill with new people or in new settings is setting generalization, and performing an untrained variation is response generalization."
+    },
+    {
+     "head": "Performance during the program does not count.",
+     "text": "High performance while the full program is still running is an intervention effect, not maintenance."
+    },
+    {
+     "head": "Probe after components are withdrawn.",
+     "text": "Test maintenance with probes after prompts, tokens, or other components have been withdrawn."
+    },
+    {
+     "head": "Thin reinforcement and use natural reinforcers.",
+     "text": "Thinning to intermittent reinforcement and connecting the skill to natural reinforcers make maintenance more likely."
+    }
+   ]
+  },
+  {
+   "lead": "Convergent control is many variables to one response, and divergent control is one variable to many responses.",
+   "beats": [
+    {
+     "head": "Most verbal behavior has several causes.",
+     "text": "Most everyday verbal behavior is controlled by more than one variable at a time."
+    },
+    {
+     "head": "Convergent: many variables, one response.",
+     "text": "Convergent multiple control occurs when several variables strengthen a single response. A hungry child who sees an apple and hears \"What do you want?\" says \"apple\" under the control of all three."
+    },
+    {
+     "head": "Divergent: one variable, many responses.",
+     "text": "Divergent multiple control occurs when one variable strengthens several different responses. Hearing \"Tell me about winter\" may strengthen \"snow,\" \"cold,\" and \"boots.\""
+    },
+    {
+     "head": "A correct response can mislead.",
+     "text": "For instruction, multiple control means that a correct response may not be under the control you intended."
+    },
+    {
+     "head": "Add control, then fade it.",
+     "text": "Use extra sources of control to get a response started, then fade them and probe the target relation alone."
+    }
+   ]
+  },
+  {
+   "lead": "Response rate and persistence are separate, and persistence grows with the amount of reinforcement in the context.",
+   "beats": [
+    {
+     "head": "Momentum is about persistence.",
+     "text": "Behavioral momentum describes how strongly behavior persists when conditions are disrupted."
+    },
+    {
+     "head": "Rate is velocity, resistance is mass.",
+     "text": "In the metaphor, response rate is like velocity, and resistance to change is like mass."
+    },
+    {
+     "head": "Contingency drives response rate.",
+     "text": "Response rate depends mainly on the contingency between the response and its reinforcer."
+    },
+    {
+     "head": "Reinforcement in the context drives resistance.",
+     "text": "Resistance to change depends mainly on how much reinforcement has been delivered in that stimulus context."
+    },
+    {
+     "head": "Rich contexts produce persistence.",
+     "text": "Behavior in a richly reinforced context therefore tends to persist more when it meets distraction, satiation, or extinction."
+    },
+    {
+     "head": "It can work against treatment.",
+     "text": "The same effect can work against treatment, because extra reinforcers in a setting can lower problem behavior now and still make it more persistent if treatment lapses."
+    },
+    {
+     "head": "High-p sequences apply the idea.",
+     "text": "The high-probability request sequence is a well-known application of the idea."
+    }
+   ]
+  },
+  {
+   "lead": "The share of behavior follows the share of reinforcement, so treatment can work by enriching the alternative.",
+   "beats": [
+    {
+     "head": "Responding matches reinforcement.",
+     "text": "The matching law states that when two or more options are available, the share of responding matches the share of reinforcement."
+    },
+    {
+     "head": "Calculate the share.",
+     "text": "If one response produces 40 of every 50 reinforcers, about 80% of responding goes to that response."
+    },
+    {
+     "head": "Relative reinforcement is what matters.",
+     "text": "The share is what matters, so one behavior can decrease simply because reinforcement for another behavior became richer."
+    },
+    {
+     "head": "Schedule type changes the pattern.",
+     "text": "Matching is clearest on concurrent interval schedules. On concurrent ratio schedules with equal reinforcers, responding usually goes almost entirely to the option that requires fewer responses."
+    },
+    {
+     "head": "Quality, amount, delay, and effort count.",
+     "text": "Reinforcer quality, amount, and delay also shift choice, as does response effort."
+    },
+    {
+     "head": "Enrich the alternative.",
+     "text": "For treatment, improve reinforcement for the alternative behavior, especially when reinforcement for problem behavior cannot be fully withheld."
+    }
+   ]
+  },
+  {
+   "lead": "Imitation is controlled by the model, and observational learning also depends on the consequences the model received.",
+   "beats": [
+    {
+     "head": "Imitation copies form, right away.",
+     "text": "Imitation occurs when a model evokes a response that has the same form as the model and follows it closely in time."
+    },
+    {
+     "head": "The model must control the response.",
+     "text": "The model must be the controlling variable, so two people who act alike because of the same bell are not imitating."
+    },
+    {
+     "head": "Observational learning uses observed consequences.",
+     "text": "Observational learning occurs when behavior changes because a person observed what someone else did and what happened as a result."
+    },
+    {
+     "head": "Form and timing can differ.",
+     "text": "It does not require the same form, and the change can appear much later. An observer can even learn what not to do."
+    },
+    {
+     "head": "It builds on simpler skills.",
+     "text": "Observational learning builds on attending, imitation, and telling reinforced responses from responses that were not reinforced."
+    },
+    {
+     "head": "Learning from a peer is not always imitation.",
+     "text": "The common exam error is calling any learning from a peer imitation."
+    }
+   ]
   }
  ],
  "Measurement, Data Display, and Interpretation": [
@@ -630,6 +916,167 @@ export const LESSONS = {
     {
      "head": "Assess generalization and program for deficits.",
      "text": "The BCBA must proactively assess generalization across settings, people, materials, and time — and implement targeted generalization programming when deficits are identified."
+    }
+   ]
+  },
+  {
+   "lead": "Choose the consequence from data, set an early win, thin the schedule, and judge the result by the behavior.",
+   "beats": [
+    {
+     "head": "The behavior must increase.",
+     "text": "A reinforcement procedure delivers a stimulus change contingent on a target behavior, and it works only if that behavior increases."
+    },
+    {
+     "head": "Positive adds, negative removes.",
+     "text": "Positive reinforcement presents or adds a stimulus, and negative reinforcement removes or reduces one."
+    },
+    {
+     "head": "Assess, then deliver immediately.",
+     "text": "Select the consequence from assessment data and deliver it immediately."
+    },
+    {
+     "head": "Set the first criterion within reach.",
+     "text": "Set the first criterion above the baseline average but no higher than the best baseline performance, so the learner earns reinforcement early."
+    },
+    {
+     "head": "Start dense, then thin.",
+     "text": "Reinforce every correct response at first, then thin to an intermittent schedule."
+    },
+    {
+     "head": "Negative reinforcement has a cost.",
+     "text": "Negative reinforcement requires an aversive condition to be present, which can evoke problem behavior, so favor positive reinforcement when either would work."
+    },
+    {
+     "head": "Judge by the data.",
+     "text": "Judge the procedure by data on the target behavior, not by whether the learner seems to like the consequence."
+    }
+   ]
+  },
+  {
+   "lead": "State the behavior, the condition, and the consequence, then make sure the real contingency matches the words.",
+   "beats": [
+    {
+     "head": "Instructions direct, rules describe contingencies.",
+     "text": "An instruction tells the learner what to do now, and a rule describes a contingency."
+    },
+    {
+     "head": "A complete rule has three parts.",
+     "text": "A complete rule names the behavior, the condition in which it applies, and the consequence."
+    },
+    {
+     "head": "Keep instructions short and direct.",
+     "text": "Good instructions are short, direct, stated as what to do, and given one step at a time when needed."
+    },
+    {
+     "head": "Check that the skill exists.",
+     "text": "Confirm that the learner can already perform the skill, because an instruction does not teach a missing skill."
+    },
+    {
+     "head": "Rules bridge weak or delayed consequences.",
+     "text": "Rules help most when the natural consequence is delayed, unlikely, or too small to notice each time."
+    },
+    {
+     "head": "Rules must match the contingency.",
+     "text": "Rules lose control when they do not match what actually happens."
+    },
+    {
+     "head": "Evaluate the change and the follow-through.",
+     "text": "To evaluate a rule, check whether behavior changes when the rule is stated and whether the stated consequence is delivered."
+    }
+   ]
+  },
+  {
+   "lead": "Ask who controls the opportunity to respond, then match the procedure and the measure to the goal.",
+   "beats": [
+    {
+     "head": "In trials, the instructor sets the pace.",
+     "text": "In a trial-based procedure the instructor controls each opportunity: a cue is presented, the learner responds, a consequence follows, and a brief pause ends the trial."
+    },
+    {
+     "head": "In free operant, the learner does.",
+     "text": "In a free-operant procedure the learner can respond at any time and at any pace."
+    },
+    {
+     "head": "Use trials for new skills.",
+     "text": "Trial-based teaching gives many opportunities and suits new discriminations and skills that rarely occur on their own."
+    },
+    {
+     "head": "Use free operant for fluency and initiation.",
+     "text": "Free-operant arrangements suit fluency, initiation, and use of the skill in everyday settings."
+    },
+    {
+     "head": "Match the measure to the procedure.",
+     "text": "The measure should fit the procedure. Percentage correct fits trials, and rate fits free-operant responding, because in trials the instructor sets the pace."
+    },
+    {
+     "head": "Mastery in trials can hide gaps.",
+     "text": "A learner at 100% in trials may still be slow or may never respond without a cue, so probe both."
+    }
+   ]
+  },
+  {
+   "lead": "Plan for side effects, measure them with the target behavior, and act when they last or spread.",
+   "beats": [
+    {
+     "head": "Procedures have side effects.",
+     "text": "Behavior-change procedures can produce emotional and elicited responses along with their intended effects."
+    },
+    {
+     "head": "Extinction can evoke bursts and aggression.",
+     "text": "Extinction can bring a temporary increase in the behavior, crying, and aggression."
+    },
+    {
+     "head": "Punishment can produce avoidance.",
+     "text": "Punishment can bring crying, aggression, and escape from or avoidance of the person or place involved."
+    },
+    {
+     "head": "Fast thinning causes ratio strain.",
+     "text": "Thinning reinforcement too quickly can bring ratio strain, seen as long pauses, avoidance, and aggression."
+    },
+    {
+     "head": "People and places can become aversive.",
+     "text": "Neutral people and places paired with aversive events can become conditioned aversive stimuli."
+    },
+    {
+     "head": "Is it elicited or maintained?",
+     "text": "Ask whether a side effect is elicited by the procedure or maintained by its own consequence, because the response to each is different."
+    },
+    {
+     "head": "Measure, then decide.",
+     "text": "Measure side effects along with the target behavior, and act when they last, spread, or outweigh the benefit."
+    }
+   ]
+  },
+  {
+   "lead": "Teach a few well-chosen relations, probe the untrained ones, and check the trained ones first if a probe fails.",
+   "beats": [
+    {
+     "head": "Some correct responses are never taught.",
+     "text": "Some instruction produces correct responses that were never directly taught."
+    },
+    {
+     "head": "Two trained relations can yield four more.",
+     "text": "In equivalence-based instruction, a learner who is taught to match A to B and A to C may then match B to A, C to A, B to C, and C to B without training."
+    },
+    {
+     "head": "Name the emergent relation.",
+     "text": "The reversed relations show symmetry, and B to C and C to B test for equivalence."
+    },
+    {
+     "head": "Matrix training recombines parts.",
+     "text": "Matrix training teaches selected combinations, such as a few color and object pairs, so that untrained combinations emerge."
+    },
+    {
+     "head": "Vary every component.",
+     "text": "The training set has to vary every component that you want to control the response."
+    },
+    {
+     "head": "Probe without teaching the answer.",
+     "text": "Test emergent relations with probes that do not teach the answer."
+    },
+    {
+     "head": "If a probe fails, check training.",
+     "text": "If a probe fails, first confirm that the trained relations are still at mastery."
     }
    ]
   }

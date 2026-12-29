@@ -251,6 +251,189 @@ export const MODULE_ENHANCEMENTS = {
         answer: "No. This is most likely SPONTANEOUS RECOVERY — a brief return of the extinguished behavior after a period of no responding. It does NOT mean treatment failed. The team should continue extinction (no attention contingent on tantrums) and the recovery typically dissipates within a session or two. Stopping or modifying the procedure now would intermittently reinforce the resurgent response and make extinction much harder.",
         hint: "There are predictable extinction phenomena beyond the burst — what does ABA call brief returns of behavior after a period of suppression?"
       }
+    },
+    {
+      // concept[4]: Behavior, Response, and Response Class: Instance vs. Group
+      example: "Eli, a 9-year-old, avoids cleanup in three ways: he says he is tired, he hides behind the bookshelf, and he argues about whose turn it is. His BCBA, Ms. Reyes, first wrote three separate programs because the behaviors looked so different. ABC data showed that all three ended cleanup, so she treated them as one functional response class. She taught one replacement response, asking for a short delay, and arranged for none of the three old forms to end cleanup.",
+      keyTerms: [
+        { term: "Behavior", def: "The activity of a living organism, public or private; movement caused only by outside force is excluded." },
+        { term: "Response", def: "A single instance of behavior." },
+        { term: "Functional response class", def: "Responses that produce the same effect on the environment, whatever their form." },
+        { term: "Topographical response class", def: "Responses that share the same form, whatever their function." }
+      ],
+      quickCheck: {
+        prompt: "A teacher groups \"kicking the desk\" and \"kicking a ball\" together because both are kicks. What kind of response class is that, and why might it mislead a treatment plan?",
+        answer: "It is a topographical response class, because the members share a form. It can mislead treatment because the two kicks probably produce different consequences. Desk kicking might produce attention or escape, while ball kicking produces play. A treatment plan needs the functional class: the responses that produce the same effect.",
+        hint: "Ask what the members have in common: how they look, or what they produce."
+      }
+    },
+    {
+      // concept[5]: Stimulus and Stimulus Class: Form, Timing, and Function
+      example: "Dr. Osei is teaching a 7-year-old to respond to signals that mean \"quiet.\" The student learns to lower his voice when he sees a finger held to the lips, a red card, or the word QUIET on the board. The three signals share no physical feature, so they form an arbitrary stimulus class. When the student later lowers his voice to a pink card and an orange card as well, Dr. Osei notes that those cards resemble the red one, which makes the group of cards a feature stimulus class.",
+      keyTerms: [
+        { term: "Stimulus", def: "An energy change that affects an organism through its receptor cells." },
+        { term: "Stimulus class", def: "A group of stimuli that share common elements in form, timing, or function." },
+        { term: "Feature stimulus class", def: "Stimuli that share physical properties or a common relation, such as breeds of dog." },
+        { term: "Arbitrary stimulus class", def: "Stimuli that evoke the same response without physical resemblance, such as 1/2 and 50%." }
+      ],
+      quickCheck: {
+        prompt: "A consultant writes, \"The bell is loud, it rings right before lunch, and students line up when they hear it.\" Which three ways of describing a stimulus are in that sentence?",
+        answer: "\"Loud\" is a formal description, because it refers to a physical feature. \"Rings right before lunch\" is a temporal description, because it places the bell in time. \"Students line up when they hear it\" is a functional description, because it states the bell's effect on behavior. Only the functional description tells you what the bell does for behavior.",
+        hint: "Look for one physical feature, one time relation, and one effect on behavior."
+      }
+    },
+    {
+      // concept[6]: Unconditioned, Conditioned, and Generalized Reinforcers
+      example: "At a clinic, a 6-year-old earns stars that can be traded only for a turn on the swing. On rainy days, when he swings all morning in the gym, the stars do almost nothing by afternoon. His BCBA adds a menu: stars now buy stickers, a song, a snack, a drawing with staff, or the swing. The stars now keep their effect on most days, because he can lose interest in one backup and still work for the others.",
+      keyTerms: [
+        { term: "Unconditioned reinforcer", def: "A reinforcer that works without any learning history, such as food or warmth." },
+        { term: "Conditioned reinforcer", def: "A formerly neutral stimulus that reinforces because it was paired with other reinforcers." },
+        { term: "Generalized conditioned reinforcer", def: "A conditioned reinforcer paired with many reinforcers, so no single motivating operation controls it." },
+        { term: "Backup reinforcer", def: "The item or activity that a token or point can be exchanged for." }
+      ],
+      quickCheck: {
+        prompt: "Two classrooms use tokens. In Room A tokens buy only pretzels. In Room B tokens buy any of 12 items. Which tokens should keep working right after a big snack, and why?",
+        answer: "The tokens in Room B. They are generalized conditioned reinforcers, because they are backed by many reinforcers and do not depend on motivation for any one of them. The tokens in Room A are conditioned reinforcers tied to one backup, so a big snack lowers the value of pretzels and of the tokens that buy them.",
+        hint: "Think about what a big snack does to the value of each backup reinforcer."
+      },
+      categorize: {
+        title: "Sort each reinforcer by where its effect came from.",
+        categories: [
+          { id: "ur", label: "Unconditioned", short: "UR", color: "#16a34a" },
+          { id: "cr", label: "Conditioned, one backup", short: "CR", color: "#2563eb" },
+          { id: "gcr", label: "Generalized conditioned", short: "GCR", color: "#dc2626" }
+        ],
+        items: [
+          { text: "A newborn turns toward a caregiver more often when turning produces milk.", correct: "ur", explanation: "Milk reinforces with no prior learning." },
+          { text: "A punch card that can be traded only for a smoothie increases on-time arrival.", correct: "cr", explanation: "The card got its effect from pairing with one backup reinforcer." },
+          { text: "Cash increases the number of extra shifts a staff member picks up.", correct: "gcr", explanation: "Money is paired with a very wide range of reinforcers." },
+          { text: "Moving into the shade increases when shade brings relief from intense heat.", correct: "ur", explanation: "Relief from extreme temperature reinforces without a pairing history." },
+          { text: "A ticket good only for a turn on the computer increases worksheet completion.", correct: "cr", explanation: "One backup reinforcer makes it conditioned, not generalized." },
+          { text: "Points that can be spent on food, games, music, or outings increase chore completion.", correct: "gcr", explanation: "Many different backups free the points from any single motivating operation." }
+        ]
+      }
+    },
+    {
+      // concept[7]: Unconditioned, Conditioned, and Generalized Punishers
+      example: "A first-grade teacher rings a small bell each time a student leaves the carpet, and the student then loses two minutes of block time. After several weeks the bell alone reduces leaving the carpet. The teacher stops taking away block time and keeps ringing the bell. Within a month the student is leaving the carpet as often as before. The BCBA explains that the bell was a conditioned punisher, and that its effect depended on continued pairing with the loss of block time.",
+      keyTerms: [
+        { term: "Unconditioned punisher", def: "A stimulus change that decreases behavior without any learning history, such as painful stimulation." },
+        { term: "Conditioned punisher", def: "A formerly neutral stimulus that decreases behavior because it was paired with other punishers." },
+        { term: "Generalized conditioned punisher", def: "A conditioned punisher paired with many punishers, so it works across many motivating conditions." },
+        { term: "Functional definition of punishment", def: "A consequence counts as a punisher only if the behavior it follows decreases in the future." }
+      ],
+      quickCheck: {
+        prompt: "A parent says, \"I scold him every time he jumps on the couch, so I am punishing it.\" Couch jumping has gone from 3 times a day to 6. What do you tell the parent?",
+        answer: "The scolding is not functioning as a punisher, because the behavior it follows has not decreased. Couch jumping doubled, so it is worth assessing whether attention from the scolding is maintaining it. Punishment is defined by its effect on future behavior, not by how unpleasant the consequence seems to the adult.",
+        hint: "What has to happen to the behavior before a consequence can be called a punisher?"
+      }
+    },
+    {
+      // concept[8]: Compound Schedules: Concurrent, Multiple, Mixed, and Chained
+      example: "Ms. Haddad, a BCBA, is thinning reinforcement for a student's requests for attention. When she wears a green wristband, every request is answered. When she wears a red one, requests are not answered. The bands alternate through the morning, so this is a multiple schedule, and requests soon occur mostly with the green band. One day she forgets the bands but keeps the same alternation. The schedule is now mixed, and requests occur at about the same rate in both components.",
+      keyTerms: [
+        { term: "Concurrent schedule", def: "Two or more schedules available at the same time for two or more responses; produces choice." },
+        { term: "Multiple schedule", def: "Alternating schedules, each with its own signal and its own reinforcement." },
+        { term: "Mixed schedule", def: "Alternating schedules with no signal showing which one is in effect." },
+        { term: "Chained schedule", def: "Signaled schedules completed in a fixed order, with the main reinforcer after the last one." }
+      ],
+      quickCheck: {
+        prompt: "Multiple and chained schedules both have a signal for each component. What is the quickest way to tell them apart?",
+        answer: "Check when the main reinforcer is delivered. In a multiple schedule, reinforcement is available under each signaled component according to its own schedule. In a chained schedule, finishing one component produces the signal for the next, and the main reinforcer follows only the last component. The new signal can act as a conditioned reinforcer along the way.",
+        hint: "Both have signals, so look at when the main reinforcer is delivered."
+      },
+      categorize: {
+        title: "Sort each arrangement by its compound schedule.",
+        categories: [
+          { id: "conc", label: "Concurrent", short: "CONC", color: "#16a34a" },
+          { id: "mult", label: "Multiple", short: "MULT", color: "#2563eb" },
+          { id: "mix", label: "Mixed", short: "MIX", color: "#a855f7" },
+          { id: "chain", label: "Chained", short: "CHAIN", color: "#dc2626" }
+        ],
+        items: [
+          { text: "Two play areas are open all recess, and each produces peer attention at a different rate.", correct: "conc", explanation: "Both options are available at the same time, so the student chooses." },
+          { text: "With the lamp on, every third answer earns a token. With the lamp off, every tenth does.", correct: "mult", explanation: "The components alternate and the lamp signals which one is in effect." },
+          { text: "Praise follows every second or every eighth answer, switching without any cue.", correct: "mix", explanation: "The components alternate with no signal." },
+          { text: "Setting the table brings out the recipe card, and finishing the recipe produces dinner.", correct: "chain", explanation: "The order is fixed, each part has a cue, and the main reinforcer comes at the end." },
+          { text: "A student may ask either of two tutors for help, and one answers far more often.", correct: "conc", explanation: "Two schedules operate at the same time for two responses." },
+          { text: "A teacher answers questions during green-card time and not during red-card time.", correct: "mult", explanation: "Reinforcement and extinction components alternate, each with its own signal." }
+        ]
+      }
+    },
+    {
+      // concept[9]: Response Maintenance: What Lasts After Teaching Ends
+      example: "Jonah, a 12-year-old, learned to pack his own lunch with a picture list, prompts from his father, and points for each completed step. After he met criterion, the prompts and points were removed and the picture list stayed on the refrigerator. His BCBA, Mr. Lindqvist, checked at 4, 8, and 12 weeks, and Jonah still packed his lunch correctly at home. Those checks show response maintenance. When Jonah packed a snack bag at his aunt's house, Mr. Lindqvist recorded it separately as generalization.",
+      keyTerms: [
+        { term: "Response maintenance", def: "Continued performance of a behavior after some or all of the intervention has ended." },
+        { term: "Maintenance probe", def: "A brief check of performance after intervention components have been withdrawn." },
+        { term: "Setting generalization", def: "Performance of the trained behavior in a setting or with people not used in training." },
+        { term: "Natural reinforcers", def: "Consequences the everyday environment already provides for the behavior." }
+      ],
+      quickCheck: {
+        prompt: "A student met criterion on a hand-washing routine. Two months later, with all prompts and rewards gone, he washes correctly at the same sink. He also washes correctly at a restaurant for the first time. Which observation is maintenance and which is generalization?",
+        answer: "Washing at the same sink two months later is response maintenance, because the trained behavior lasted after the intervention ended. Washing at the restaurant is setting generalization, because it happened in a place that was not used in training. The same skill can show both, and each one has to be tested separately.",
+        hint: "One observation is about time, and the other is about place."
+      }
+    },
+    {
+      // concept[10]: Multiple Control in Verbal Behavior: Convergent and Divergent
+      example: "A 5-year-old answers \"guitar\" when his teacher holds up a picture of a guitar and starts the phrase, \"You play the...\" The program lists \"guitar\" as a mastered tact. His BCBA, Ms. Fontaine, points out that the picture and the fill-in phrase converge on the response. She probes with the picture alone, and the child does not answer. She keeps the phrase as a prompt, fades it one word at a time, and records the tact as mastered only when the picture alone evokes it.",
+      keyTerms: [
+        { term: "Multiple control", def: "A verbal relation in which more than one variable, or more than one response, is involved." },
+        { term: "Convergent multiple control", def: "Several variables strengthen a single verbal response." },
+        { term: "Divergent multiple control", def: "One variable strengthens several different verbal responses." },
+        { term: "Transfer of control", def: "Fading added sources of control so the target variable alone evokes the response." }
+      ],
+      quickCheck: {
+        prompt: "A teacher says \"Name some foods,\" and a student answers \"pizza,\" \"rice,\" and \"soup.\" Later, the same student smells popcorn, sees the bag, and says \"popcorn.\" Which event shows divergent control and which shows convergent control?",
+        answer: "\"Name some foods\" shows divergent control, because one verbal stimulus strengthened several different responses. \"Popcorn\" shows convergent control, because the smell and the sight of the bag both strengthened one response. If the student was also hungry, the motivating operation is a third converging variable.",
+        hint: "Count the variables and count the responses."
+      }
+    },
+    {
+      // concept[11]: Behavioral Momentum: Why Some Behavior Persists
+      example: "Two students complete about the same amount of independent reading. In one classroom, reading has been praised every few minutes for months. In the other, it has been praised about once a day. When the school loses its air conditioning for a week, the first student's reading drops slightly and the second student's reading nearly stops. Their BCBA, Dr. Amari, explains that equal response rates hid a difference in resistance to change, and that the richer reinforcement history in the first classroom produced the persistence.",
+      keyTerms: [
+        { term: "Behavioral momentum", def: "The tendency of behavior to persist when conditions are disrupted, described by rate and resistance to change." },
+        { term: "Resistance to change", def: "How little responding declines under disruption; the counterpart of mass." },
+        { term: "Disruptor", def: "An event that challenges ongoing behavior, such as distraction, satiation, or extinction." },
+        { term: "High-probability request sequence", def: "Several easy, reinforced requests delivered just before a request that is rarely followed." }
+      ],
+      quickCheck: {
+        prompt: "A team adds frequent free access to toys in a classroom, and problem behavior drops. Why might momentum research make the team cautious about ending the toys and all other treatment at once?",
+        answer: "The added toys increased the total amount of reinforcement in that classroom. According to momentum research, resistance to change depends mainly on the reinforcement delivered in the context, even when it is not contingent on the behavior. Problem behavior could be low during treatment and still be more persistent if treatment ends suddenly. The team should plan gradual thinning and check for relapse.",
+        hint: "Reinforcers that are free still add to the reinforcement in the setting."
+      }
+    },
+    {
+      // concept[12]: The Matching Law: Behavior as Choice
+      example: "During group work, a 14-year-old gets a reaction from classmates about 40 times for sarcastic remarks and about 10 times for on-topic comments. Observers find that about 80% of his remarks are sarcastic, which is close to what the matching law predicts. The team cannot stop classmates from reacting. The BCBA instead has the teacher and two peers respond to on-topic comments far more often and more quickly. As the share of reinforcement for on-topic comments rises, so does the share of on-topic comments.",
+      keyTerms: [
+        { term: "Matching law", def: "The share of responding given to an option matches the share of reinforcement it produces." },
+        { term: "Response allocation", def: "How behavior is divided among the options available at the same time." },
+        { term: "Relative rate of reinforcement", def: "One option's reinforcers divided by the total reinforcers from all options." },
+        { term: "Exclusive preference", def: "Nearly all responding goes to one option, as is common on concurrent ratio schedules." }
+      ],
+      quickCheck: {
+        prompt: "Problem behavior produces 12 reinforcers an hour and an appropriate request produces 4. What share of responding does the matching law predict for the request, and what is one way to raise it without touching the 12?",
+        answer: "The request produces 4 of 16 reinforcers, so the matching law predicts about 25% of responding. To raise it without changing the 12, enrich reinforcement for requests. If requests produced 24 reinforcers an hour, their share would be 24 of 36, or about 67%. Better quality, larger amounts, or shorter delays for requests would also shift choice.",
+        hint: "Divide the reinforcers for the request by the total from both responses."
+      }
+    },
+    {
+      // concept[13]: Imitation vs. Observational Learning
+      example: "During art, a 6-year-old watches a classmate ask for glitter without saying \"please\" and get told no. A second classmate says \"please\" and gets the glitter. Ten minutes later the 6-year-old says \"please\" when he asks for paint. His BCBA, Mrs. Tran, records this as observational learning: he used the consequences he saw to choose his own response, and he asked for something different. When he had copied the art teacher's brush stroke a moment after seeing it, she recorded that as imitation.",
+      keyTerms: [
+        { term: "Imitation", def: "A response evoked by a model, with the same form as the model, that follows it closely in time." },
+        { term: "Observational learning", def: "A change in behavior that results from observing another person's behavior and its consequences." },
+        { term: "Formal similarity", def: "The model and the response have the same physical form." },
+        { term: "Consequence discrimination", def: "Telling apart observed responses that were reinforced from those that were not." }
+      ],
+      quickCheck: {
+        prompt: "A teenager sees a coworker get thanked for restocking shelves early. The next week the teenager starts cleaning the break room early. Is this imitation or observational learning?",
+        answer: "It is observational learning. The teenager's behavior changed after observing a coworker's behavior and its consequence. It is not imitation, because the response has a different form from the model and occurred a week later.",
+        hint: "Compare the form and the timing, and ask what role the thank-you played."
+      }
     }
   ],
 
@@ -652,6 +835,81 @@ export const MODULE_ENHANCEMENTS = {
         prompt: "A learner uses an AAC device to request snacks during therapy sessions but never spontaneously requests with parents at home. What's the diagnosis and what should the BCBA program?",
         answer: "STIMULUS GENERALIZATION FAILURE — the response is under tight stimulus control of the therapy context (specific therapist, specific room). Program: MULTIPLE EXEMPLAR TRAINING across people, settings, and times of day. Train communication partners (parents, siblings) to honor requests. Then program for NATURAL MAINTAINING CONTINGENCIES — make sure the response actually produces snacks at home, not just praise.",
         hint: "Generalization rarely happens by accident. What active programming gets the response into new contexts?"
+      }
+    },
+    {
+      // concept[4]: Designing Positive and Negative Reinforcement Procedures
+      example: "A 10-year-old writes an average of 3 sentences during writing time, and his best day is 5. His BCBA, Mr. Baptiste, sets the first criterion at 4 sentences and lets him earn drawing time right after he meets it. The student contacts the reinforcer on the first day. As his writing increases, the criterion rises to 5 and then 7, and drawing time shifts to every second or third success. Mr. Baptiste keeps the plan because the sentence count is climbing, not because the student says drawing is fun.",
+      keyTerms: [
+        { term: "Positive reinforcement procedure", def: "Presenting or adding a stimulus after the target behavior so that the behavior increases." },
+        { term: "Negative reinforcement procedure", def: "Removing or reducing a stimulus after the target behavior so that the behavior increases." },
+        { term: "Initial criterion", def: "First requirement for reinforcement, set above the baseline average and at or below the best baseline performance." },
+        { term: "Schedule thinning", def: "Gradually requiring more behavior or time between reinforcers." }
+      ],
+      quickCheck: {
+        prompt: "In baseline a student stays seated for 2, 4, 3, 6, and 5 minutes. What is a reasonable first criterion for reinforcement, and why?",
+        answer: "The baseline average is 4 minutes and the best performance is 6 minutes, so 5 or 6 minutes is reasonable. A criterion at or below the average would reinforce what the student already does. A criterion far above 6 would mean he rarely earns reinforcement, and the behavior would have little chance to be strengthened.",
+        hint: "Find the average and the best day, then aim between them."
+      }
+    },
+    {
+      // concept[5]: Designing Instructions and Rules
+      example: "An after-school program posts the rule \"Be respectful of materials.\" Nothing changes. The BCBA, Ms. Whitlock, rewrites it: \"When the timer rings, put your materials in the bin, and you choose the closing game.\" The new rule names the condition, the behavior, and the consequence. She also trains staff to let students choose the game every time they earn it. Materials are put away on 9 of the next 10 days, starting on the first day the rule was stated.",
+      keyTerms: [
+        { term: "Instruction", def: "A verbal antecedent that tells the learner which behavior to perform." },
+        { term: "Rule", def: "A verbal description of a contingency: the behavior, the condition, and the consequence." },
+        { term: "Rule-governed behavior", def: "Behavior controlled by a stated contingency rather than by direct contact with it." },
+        { term: "Contingency match", def: "The consequence stated in the rule is the consequence that actually occurs." }
+      ],
+      quickCheck: {
+        prompt: "A staff handbook says, \"Turn in data sheets on time.\" Compliance is poor. Which parts of a complete rule are missing, and what else should you check before rewriting it?",
+        answer: "The rule names a behavior but gives no clear condition, such as a deadline, and no consequence. A complete version might be, \"Turn in data sheets by 4 p.m. on Friday and your notes are reviewed first on Monday.\" Also check whether staff know how to complete the sheets, and whether anything actually happens now when sheets are early or late.",
+        hint: "Look for the behavior, the condition, and the consequence."
+      }
+    },
+    {
+      // concept[6]: Trial-Based vs. Free-Operant Procedures
+      example: "A 7-year-old names 30 community signs with 100% accuracy when his RBT holds up cards. On a walk through the neighborhood he says nothing about the signs he passes. His BCBA, Dr. Kaur, keeps a short trial-based review for new signs and adds daily walks in which he can comment at any time. Staff respond with interest each time he points out a sign. She graphs percentage correct for the card trials and comments per walk minute for the walks.",
+      keyTerms: [
+        { term: "Trial-based procedure", def: "The instructor presents each opportunity to respond, and each trial has a clear start and end." },
+        { term: "Free-operant procedure", def: "The learner can respond at any time and at any pace." },
+        { term: "Intertrial interval", def: "The brief pause between the end of one trial and the start of the next." },
+        { term: "Fluency", def: "Accurate responding at a useful pace, usually measured as rate." }
+      ],
+      quickCheck: {
+        prompt: "Why is responses per minute a poor primary measure for a session of instructor-paced trials?",
+        answer: "In a trial-based session the learner can respond only when the instructor presents a trial. Responses per minute would mostly reflect how fast the instructor presents trials, not how fast the learner can respond. Percentage correct is a better fit. To measure the learner's own pace, use a free-operant arrangement such as a 1-minute timing.",
+        hint: "Who decides when the next response can happen?"
+      }
+    },
+    {
+      // concept[7]: Emotional and Elicited Effects of Behavior-Change Procedures
+      example: "A BCBA, Mr. Castellano, raises a student's requirement from 4 math problems per break to 20 in one step. The student starts pausing for minutes at a time, tears a worksheet, and asks to go home. Mr. Castellano suspects ratio strain, because accuracy on completed problems is still high and the change began with the larger requirement. He returns to 5 problems per break, raises the requirement by one or two problems at a time, and graphs pauses and torn worksheets next to problems completed.",
+      keyTerms: [
+        { term: "Extinction burst", def: "A temporary increase in behavior soon after its reinforcement stops." },
+        { term: "Ratio strain", def: "Pausing, avoidance, or aggression when reinforcement is thinned too quickly." },
+        { term: "Elicited response", def: "A reflexive response, such as crying or flinching, produced by an antecedent stimulus." },
+        { term: "Conditioned aversive stimulus", def: "A formerly neutral person, place, or event that is aversive because it was paired with aversive events." }
+      ],
+      quickCheck: {
+        prompt: "After a new consequence program begins, a child starts crying at the clinic door every day. The target behavior is down by 70%. Is the program a success?",
+        answer: "Not yet. The target behavior decreased, but crying at the door suggests that the clinic is becoming a conditioned aversive stimulus. That kind of side effect can spread to staff and to other programs, and it can lead to avoidance. Measure the crying, check whether anything is maintaining it, and change the procedure if it continues.",
+        hint: "Look past the target behavior to what is being paired with the clinic."
+      }
+    },
+    {
+      // concept[8]: Teaching for Emergent Relations and Generative Performance
+      example: "Dr. Nakamura is teaching a 9-year-old the names, flags, and capitals of four countries. She teaches him to select the flag when he hears the country (A to B) and the capital when he hears the country (A to C). In probes without feedback he matches flags to capitals on 15 of 16 trials, although he was never taught to do that. The one error involved a country whose name-to-capital relation had slipped below mastery, so she retaught that relation before probing again. Teaching 8 relations made 16 more possible without direct teaching.",
+      keyTerms: [
+        { term: "Emergent relation", def: "A correct relation between stimuli that was never directly taught." },
+        { term: "Symmetry", def: "The reversal of a trained relation: taught A to B, the learner shows B to A." },
+        { term: "Matrix training", def: "Teaching selected combinations of components so that untrained combinations emerge." },
+        { term: "Emergence probe", def: "A test of an untrained relation that does not teach the correct answer." }
+      ],
+      quickCheck: {
+        prompt: "A learner is taught \"red car,\" \"red cup,\" and \"red ball\" and then fails \"blue car,\" even though he can name blue and car separately. What was wrong with the training set?",
+        answer: "Color never varied. Every trained label included \"red,\" so the learner could be correct by attending to the object alone. A better set varies both parts and overlaps them, for example \"red car,\" \"red cup,\" \"blue cup,\" and \"blue ball.\" The cup appears in two colors, so color has to control part of the response. Then probe untrained combinations such as \"blue car.\"",
+        hint: "Look for the component that stayed the same on every trained trial."
       }
     }
   ],

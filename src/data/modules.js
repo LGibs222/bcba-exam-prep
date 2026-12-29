@@ -95,6 +95,46 @@ export const MODULES = {
       {
         "title": "Extinction: Mechanisms, Bursts, and Clinical Management",
         "body": "Extinction involves withholding the reinforcer that previously maintained a behavior, resulting in eventual reduction. Common side effects include extinction burst (temporary increase in rate, intensity, or variability of the target behavior), aggression, and emotional behavior. Spontaneous recovery (temporary return of extinguished behavior after a period of no behavior) is a separate phenomenon that occurs days or weeks into extinction and does NOT indicate treatment failure. Critical clinical consideration: extinction is function-specific. Extinction for attention-maintained behavior (ignoring) will inadvertently reinforce escape-maintained behavior. The procedure must match the maintaining function."
+      },
+      {
+        "title": "Behavior, Response, and Response Class: Instance vs. Group",
+        "body": "Behavior is the activity of a living organism, and it includes private events such as thinking. Being moved by an outside force, such as a push or a gust of wind, is not behavior. A response is one single instance of behavior. A response class is a group of responses that share a defining feature. The term usually refers to a functional response class, in which the members produce the same effect on the environment. A topographical response class is defined by shared form instead. Asking, pointing, and crying look different, but they belong to one functional class if each one produces the same toy. The common exam error is grouping by appearance when the question asks about function."
+      },
+      {
+        "title": "Stimulus and Stimulus Class: Form, Timing, and Function",
+        "body": "A stimulus is an energy change that affects an organism through its receptor cells. Any stimulus can be described by its physical features, by when it occurs relative to behavior, or by its effect on behavior. A stimulus class is a group of stimuli that share one or more of those elements. In a feature stimulus class the members look or sound alike in some way, as different breeds of dog do. In an arbitrary stimulus class the members evoke the same response without any physical resemblance, as 1/2, 0.5, and 50% do. The common exam error is assuming that members of a stimulus class have to look alike."
+      },
+      {
+        "title": "Unconditioned, Conditioned, and Generalized Reinforcers",
+        "body": "An unconditioned reinforcer works without any learning history, as food, water, and warmth do. A conditioned reinforcer starts out neutral and gains its effect through pairing with other reinforcers. A generalized conditioned reinforcer has been paired with many different reinforcers, so it does not depend on motivation for any single one. Money, praise, and tokens with many backup reinforcers are the usual examples. A token that buys only one item is a conditioned reinforcer, but it is not a generalized one. Conditioned reinforcers can also lose their effect when the pairing stops. The classification depends on where the effect came from, not on how strong the reinforcer is."
+      },
+      {
+        "title": "Unconditioned, Conditioned, and Generalized Punishers",
+        "body": "A punisher is defined by its effect: the behavior it follows occurs less often in the future. An unconditioned punisher works without any learning history, as painful stimulation and extremely loud noise do. A conditioned punisher gains its effect through pairing with other punishers. A generalized conditioned punisher has been paired with many different punishers, so it works across many motivating conditions, as a reprimand often does. A conditioned punisher weakens when it is presented repeatedly without the punishers that established it. The common exam error is calling a stimulus a punisher because it seems unpleasant, when the behavior has not decreased."
+      },
+      {
+        "title": "Compound Schedules: Concurrent, Multiple, Mixed, and Chained",
+        "body": "Compound schedules combine two or more basic schedules of reinforcement. In a concurrent schedule the options are available at the same time, so the learner can choose between them. In a multiple schedule the component schedules alternate, and each one has its own signal. A mixed schedule also alternates components, but nothing signals which one is in effect. In a chained schedule the components occur in a fixed order, each with its own signal, and the main reinforcer comes only after the last one. To tell them apart, ask whether the options are available together, then whether the main reinforcer comes only at the end, then whether the components are signaled."
+      },
+      {
+        "title": "Response Maintenance: What Lasts After Teaching Ends",
+        "body": "Response maintenance is the continued performance of a target behavior after some or all of the intervention that produced it has ended. The key question is time after intervention, not a new place or a new form of the behavior. Performing the skill with new people or in new settings is setting generalization, and performing an untrained variation is response generalization. High performance while the full program is still running is an intervention effect, not maintenance. Test maintenance with probes after prompts, tokens, or other components have been withdrawn. Thinning to intermittent reinforcement and connecting the skill to natural reinforcers make maintenance more likely."
+      },
+      {
+        "title": "Multiple Control in Verbal Behavior: Convergent and Divergent",
+        "body": "Most everyday verbal behavior is controlled by more than one variable at a time. Convergent multiple control occurs when several variables strengthen a single response. A hungry child who sees an apple and hears \"What do you want?\" says \"apple\" under the control of all three. Divergent multiple control occurs when one variable strengthens several different responses. Hearing \"Tell me about winter\" may strengthen \"snow,\" \"cold,\" and \"boots.\" For instruction, multiple control means that a correct response may not be under the control you intended. Use extra sources of control to get a response started, then fade them and probe the target relation alone."
+      },
+      {
+        "title": "Behavioral Momentum: Why Some Behavior Persists",
+        "body": "Behavioral momentum describes how strongly behavior persists when conditions are disrupted. In the metaphor, response rate is like velocity, and resistance to change is like mass. Response rate depends mainly on the contingency between the response and its reinforcer. Resistance to change depends mainly on how much reinforcement has been delivered in that stimulus context. Behavior in a richly reinforced context therefore tends to persist more when it meets distraction, satiation, or extinction. The same effect can work against treatment, because extra reinforcers in a setting can lower problem behavior now and still make it more persistent if treatment lapses. The high-probability request sequence is a well-known application of the idea."
+      },
+      {
+        "title": "The Matching Law: Behavior as Choice",
+        "body": "The matching law states that when two or more options are available, the share of responding matches the share of reinforcement. If one response produces 40 of every 50 reinforcers, about 80% of responding goes to that response. The share is what matters, so one behavior can decrease simply because reinforcement for another behavior became richer. Matching is clearest on concurrent interval schedules. On concurrent ratio schedules with equal reinforcers, responding usually goes almost entirely to the option that requires fewer responses. Reinforcer quality, amount, and delay also shift choice, as does response effort. For treatment, improve reinforcement for the alternative behavior, especially when reinforcement for problem behavior cannot be fully withheld."
+      },
+      {
+        "title": "Imitation vs. Observational Learning",
+        "body": "Imitation occurs when a model evokes a response that has the same form as the model and follows it closely in time. The model must be the controlling variable, so two people who act alike because of the same bell are not imitating. Observational learning occurs when behavior changes because a person observed what someone else did and what happened as a result. It does not require the same form, and the change can appear much later. An observer can even learn what not to do. Observational learning builds on attending, imitation, and telling reinforced responses from responses that were not reinforced. The common exam error is calling any learning from a peer imitation."
       }
     ],
     "practice": [
@@ -485,6 +525,26 @@ export const MODULES = {
       {
         "title": "Generalization Programming: Teaching for Transfer",
         "body": "Generalization does not occur automatically — it must be systematically programmed. Key strategies include training sufficient exemplars (multiple instances across stimulus variation), training loosely (varying non-essential features during training), programming common stimuli (incorporating natural environment stimuli into training), and using natural maintaining contingencies (transitioning from contrived to natural reinforcers). A critical misconception: training to criterion in one setting does NOT ensure generalization to other settings. The BCBA must proactively assess generalization across settings, people, materials, and time — and implement targeted generalization programming when deficits are identified."
+      },
+      {
+        "title": "Designing Positive and Negative Reinforcement Procedures",
+        "body": "A reinforcement procedure delivers a stimulus change contingent on a target behavior, and it works only if that behavior increases. Positive reinforcement presents or adds a stimulus, and negative reinforcement removes or reduces one. Select the consequence from assessment data and deliver it immediately. Set the first criterion above the baseline average but no higher than the best baseline performance, so the learner earns reinforcement early. Reinforce every correct response at first, then thin to an intermittent schedule. Negative reinforcement requires an aversive condition to be present, which can evoke problem behavior, so favor positive reinforcement when either would work. Judge the procedure by data on the target behavior, not by whether the learner seems to like the consequence."
+      },
+      {
+        "title": "Designing Instructions and Rules",
+        "body": "An instruction tells the learner what to do now, and a rule describes a contingency. A complete rule names the behavior, the condition in which it applies, and the consequence. Good instructions are short, direct, stated as what to do, and given one step at a time when needed. Confirm that the learner can already perform the skill, because an instruction does not teach a missing skill. Rules help most when the natural consequence is delayed, unlikely, or too small to notice each time. Rules lose control when they do not match what actually happens. To evaluate a rule, check whether behavior changes when the rule is stated and whether the stated consequence is delivered."
+      },
+      {
+        "title": "Trial-Based vs. Free-Operant Procedures",
+        "body": "In a trial-based procedure the instructor controls each opportunity: a cue is presented, the learner responds, a consequence follows, and a brief pause ends the trial. In a free-operant procedure the learner can respond at any time and at any pace. Trial-based teaching gives many opportunities and suits new discriminations and skills that rarely occur on their own. Free-operant arrangements suit fluency, initiation, and use of the skill in everyday settings. The measure should fit the procedure. Percentage correct fits trials, and rate fits free-operant responding, because in trials the instructor sets the pace. A learner at 100% in trials may still be slow or may never respond without a cue, so probe both."
+      },
+      {
+        "title": "Emotional and Elicited Effects of Behavior-Change Procedures",
+        "body": "Behavior-change procedures can produce emotional and elicited responses along with their intended effects. Extinction can bring a temporary increase in the behavior, crying, and aggression. Punishment can bring crying, aggression, and escape from or avoidance of the person or place involved. Thinning reinforcement too quickly can bring ratio strain, seen as long pauses, avoidance, and aggression. Neutral people and places paired with aversive events can become conditioned aversive stimuli. Ask whether a side effect is elicited by the procedure or maintained by its own consequence, because the response to each is different. Measure side effects along with the target behavior, and act when they last, spread, or outweigh the benefit."
+      },
+      {
+        "title": "Teaching for Emergent Relations and Generative Performance",
+        "body": "Some instruction produces correct responses that were never directly taught. In equivalence-based instruction, a learner who is taught to match A to B and A to C may then match B to A, C to A, B to C, and C to B without training. The reversed relations show symmetry, and B to C and C to B test for equivalence. Matrix training teaches selected combinations, such as a few color and object pairs, so that untrained combinations emerge. The training set has to vary every component that you want to control the response. Test emergent relations with probes that do not teach the answer. If a probe fails, first confirm that the trained relations are still at mastery."
       }
     ],
     "practice": [
