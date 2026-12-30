@@ -269,15 +269,15 @@ export const MODULES = {
         "rationale": "Partial interval recording scores an interval as occurring if the behavior happens at any point during the interval, leading to overestimation. Aligns with Task C-6."
       },
       {
-        "stem": "A client's tantrum behavior shows a decreasing trend over the past week, with data points of 8, 6, 5, 3, and 2 occurrences per day. This pattern suggests:",
+        "stem": "A BCBA starts an intervention for a client's tantrums before collecting any baseline data. Observation time is the same each day. Over the first 5 days, tantrums occur 9, 7, 6, 4, and 3 times. Which interpretation do these data support?",
         "options": [
-          "More data collection is needed",
-          "The behavior is increasing",
-          "The data shows high variability",
-          "The intervention is effective"
+          "Tantrums are decreasing because of the intervention",
+          "Tantrums are too variable for any trend to be seen",
+          "Tantrums are stable, so the intervention has no effect",
+          "Tantrums are decreasing, but the cause is not yet known"
         ],
         "correct": 3,
-        "rationale": "The consistent decreasing trend suggests the intervention is producing the desired behavior change. Aligns with Task C-11."
+        "rationale": "Tantrums fall steadily from 9 to 3, so a decreasing trend is clear. Without a baseline, the BCBA cannot tell whether the decrease began before the intervention or would have happened without it, so crediting the intervention goes beyond the data. The points follow a clear downward path, so they are not too variable to show a trend, and a steady decrease is not a stable pattern. Aligns with Task C-11."
       }
     ]
   },
@@ -585,15 +585,15 @@ export const MODULES = {
     ],
     "practice": [
       {
-        "stem": "A client's self-injurious behavior decreases when they are given a stress ball to squeeze. This intervention works through:",
+        "stem": "A functional analysis shows that a client's arm pinching is maintained by automatic reinforcement. In a follow-up assessment, pinching nearly stops whenever he has a stress ball to squeeze. Based on these results, which procedure should the BCBA recommend?",
         "options": [
-          "Positive punishment",
-          "Negative punishment",
-          "Response substitution",
-          "Extinction"
+          "Keep the stress ball within his reach when pinching is likely",
+          "Hand him the stress ball each time he pinches his arm",
+          "Put the stress ball away and ignore the pinching",
+          "Give him a break from work each time he pinches his arm"
         ],
-        "correct": 2,
-        "rationale": "Matched stimulation (also called competing stimuli) provides an alternative source of sensory input that matches the reinforcement produced by the problem behavior, thereby reducing the motivation to engage in self-injury. This is a well-established intervention for automatically reinforced behavior. Aligns with Task H-2."
+        "correct": 0,
+        "rationale": "Pinching nearly stops when the stress ball is available, most likely because squeezing it provides stimulation that competes with pinching, so he should have it before pinching starts. Handing it to him after each pinch could strengthen pinching. Ignoring the pinching would not work as extinction, because other people do not deliver the reinforcer. A break after each pinch addresses an escape function that the analysis did not show, and it could strengthen pinching. Aligns with Task H-2."
       },
       {
         "stem": "A behavior analyst is designing an intervention for a client whose aggressive behavior is maintained by escape from demands. The intervention should include:",
@@ -618,15 +618,15 @@ export const MODULES = {
         "rationale": "Visual schedules are effective antecedent interventions for transition difficulties. Aligns with Task G-5."
       },
       {
-        "stem": "A behavior analyst wants to increase a client's independent work skills. The most appropriate prompting strategy would be:",
+        "stem": "A client is learning to pack orders on his own, and none of the steps are in his repertoire yet. In earlier programs he often hit himself after making an error. Which prompting strategy should the BCBA select?",
         "options": [
-          "Always use the most intrusive prompt to ensure success",
-          "Use a least-to-most prompting hierarchy",
-          "Avoid prompts to promote independence",
-          "Use a most-to-least prompting hierarchy"
+          "Least-to-most prompts, with more help after each error",
+          "Full physical prompts on every step, with no plan to fade",
+          "No prompts, so that he learns from his own errors",
+          "Most-to-least prompts, with help faded as he succeeds"
         ],
         "correct": 3,
-        "rationale": "When a client has a history of problem behavior following errors, most-to-least (errorless learning) prompting is preferred because it minimizes errors by starting with the most intrusive prompt and systematically fading to less intrusive levels. This reduces frustration and problem behavior while building toward independence. Aligns with Task G-7."
+        "rationale": "The steps are new and errors have been followed by self-injury, so the BCBA should prevent errors by starting with enough help for a correct response and then fading that help. Least-to-most prompting allows errors before more help is given, so it better suits a learner who already has some of the skill and tolerates errors. Full physical prompts with no plan to fade could make him depend on prompts. Giving no prompts makes errors likely on steps he has never learned. Aligns with Task G-7."
       },
       {
         "stem": "A client engages in problem behavior when preferred items are not available. An appropriate intervention would be:",
