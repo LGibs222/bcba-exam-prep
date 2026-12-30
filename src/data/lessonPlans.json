@@ -573,6 +573,68 @@
      1
     ]
    ]
+  },
+  {
+   "lead": "Ask whether every response during the observation gets its own record.",
+   "beats": [
+    [
+     "Continuous detects every instance.",
+     1
+    ],
+    [
+     "Discontinuous can miss some.",
+     1
+    ],
+    [
+     "Ask the two-response question.",
+     1
+    ],
+    [
+     "Sort the common methods.",
+     2
+    ],
+    [
+     "Length does not decide it.",
+     1
+    ],
+    [
+     "Interval scores are not counts.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Once a procedure works, ask how many trials, how much time, and what resources it took.",
+   "beats": [
+    [
+     "Efficiency is the cost of change.",
+     1
+    ],
+    [
+     "Count trials to criterion.",
+     1
+    ],
+    [
+     "Keep the comparison fair.",
+     1
+    ],
+    [
+     "Track teaching time per target.",
+     1
+    ],
+    [
+     "Trials and time can disagree.",
+     1
+    ],
+    [
+     "Weigh gains against costs.",
+     1
+    ],
+    [
+     "Effective comes first.",
+     1
+    ]
+   ]
   }
  ],
  "Experimental Design": [
@@ -663,6 +725,89 @@
      2
     ]
    ]
+  },
+  {
+   "lead": "One variable is changed on purpose, and the other is measured to see what happens.",
+   "beats": [
+    [
+     "One is changed, one is measured.",
+     1
+    ],
+    [
+     "Know the usual pattern.",
+     1
+    ],
+    [
+     "The role decides, not the event.",
+     2
+    ],
+    [
+     "Each has its own data.",
+     1
+    ],
+    [
+     "Watch for other changes.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Single-case designs show what happens to a person, and group designs show what happens on average.",
+   "beats": [
+    [
+     "Each one compares something different.",
+     1
+    ],
+    [
+     "Single-case shows individual change.",
+     2
+    ],
+    [
+     "Group designs show average effects.",
+     2
+    ],
+    [
+     "Each one has a blind spot.",
+     1
+    ],
+    [
+     "Repeated effects build generality.",
+     1
+    ],
+    [
+     "Let the question choose.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Ask what differs between the conditions: the treatment, the parts, or the amount.",
+   "beats": [
+    [
+     "Three analyses, three questions.",
+     1
+    ],
+    [
+     "Comparative: which treatment?",
+     1
+    ],
+    [
+     "Component: which parts?",
+     2
+    ],
+    [
+     "Parametric: how much?",
+     1
+    ],
+    [
+     "Look at what differs.",
+     1
+    ],
+    [
+     "Each one has a practical purpose.",
+     1
+    ]
+   ]
   }
  ],
  "Ethical and Professional Issues": [
@@ -738,6 +883,101 @@
     ],
     [
      "Practicing outside competence is an immediate violation.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Name who carries each consequence: the analyst, other people, or the whole profession.",
+   "beats": [
+    [
+     "Risk falls at three levels.",
+     1
+    ],
+    [
+     "Risks to the analyst.",
+     1
+    ],
+    [
+     "Risks to other people.",
+     2
+    ],
+    [
+     "Risks to the profession.",
+     1
+    ],
+    [
+     "One act can create all three.",
+     1
+    ],
+    [
+     "Name who carries each one.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Listen and check, take feedback, ask early, and build on shared goals.",
+   "beats": [
+    [
+     "These skills can be practiced.",
+     1
+    ],
+    [
+     "Listen, restate, check.",
+     1
+    ],
+    [
+     "Take feedback without defending.",
+     1
+    ],
+    [
+     "Ask before you decide.",
+     1
+    ],
+    [
+     "Build on shared goals.",
+     1
+    ],
+    [
+     "Respect is not agreement.",
+     1
+    ],
+    [
+     "Clarify first, solve second.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Look for a pattern in your own decisions, check it, and correct what it affected.",
+   "beats": [
+    [
+     "Bias gets ahead of the evidence.",
+     1
+    ],
+    [
+     "It can favor or disfavor.",
+     1
+    ],
+    [
+     "It shapes ordinary decisions.",
+     1
+    ],
+    [
+     "Confirmation bias filters evidence.",
+     1
+    ],
+    [
+     "Look at patterns, not intentions.",
+     1
+    ],
+    [
+     "Build in checks.",
+     1
+    ],
+    [
+     "Correct the decision.",
      1
     ]
    ]
@@ -820,6 +1060,35 @@
     ],
     [
      "Assess before and after treatment.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Ask the family early, adjust the assessment, and interpret results by standards that matter to them.",
+   "beats": [
+    [
+     "Culture shapes what is expected.",
+     1
+    ],
+    [
+     "Ask, do not assume.",
+     1
+    ],
+    [
+     "Language matters twice.",
+     1
+    ],
+    [
+     "Check what counts as a need.",
+     1
+    ],
+    [
+     "Change the assessment.",
+     2
+    ],
+    [
+     "This family, not every family.",
      1
     ]
    ]
@@ -1173,6 +1442,39 @@
     ],
     [
      "The Ethics Code requires continuity of care.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Name the learner, the condition, the behavior, and the criterion, so that anyone could score it.",
+   "beats": [
+    [
+     "A goal has four parts.",
+     1
+    ],
+    [
+     "Condition: when, where, what help.",
+     1
+    ],
+    [
+     "Behavior: seen or heard.",
+     1
+    ],
+    [
+     "Criterion: what counts as mastery.",
+     1
+    ],
+    [
+     "Fit the measure to the goal.",
+     1
+    ],
+    [
+     "Say what the learner will do.",
+     1
+    ],
+    [
+     "Base the level on data.",
      1
     ]
    ]

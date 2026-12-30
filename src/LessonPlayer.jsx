@@ -145,6 +145,7 @@ export default function LessonPlayer({ domain, concepts, enhancements, lessons, 
   const [active, setActive] = useState(-1)
   const [rate, setRate] = useState(0)
   const run = useRef(0)
+  const rootRef = useRef(null)
 
   const full = i => ({ ...concepts[i], ...(enhancements?.[i] || {}) })
   const lessonOf = i => lessons?.[i] || { lead: null, beats: [{ head: null, text: concepts[i].body }] }
@@ -167,6 +168,15 @@ export default function LessonPlayer({ domain, concepts, enhancements, lessons, 
   useEffect(() => () => { run.current++; stopTTS() }, [])
   // Lets app chrome (a floating help button) clear the sticky footer.
   useEffect(() => { document.body.classList.add('lp-on'); return () => document.body.classList.remove('lp-on') }, [])
+  // The help button rides just above the lesson's own buttons, wherever they are on the page, so it never covers one.
+  useEffect(() => {
+    const root = rootRef.current, bar = root?.querySelector('.lp-foot, .lp-pagenav'), css = document.body.style
+    if (!bar) return
+    const place = () => css.setProperty('--fab-bottom', `${Math.max(16, Math.round(innerHeight - bar.getBoundingClientRect().top + 14))}px`)
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(place) : null
+    place(); ro?.observe(root); addEventListener('scroll', place, { passive: true }); addEventListener('resize', place)
+    return () => { ro?.disconnect(); removeEventListener('scroll', place); removeEventListener('resize', place); css.removeProperty('--fab-bottom') }
+  }, [view, ci])
 
   const goStep = n => {
     if (n < 0) { if (ci > 0) { const p = ci - 1; setCi(p); setSi(buildSteps(full(p), lessonOf(p), !!visualOf(full(p))).length - 1) } return }
@@ -229,7 +239,7 @@ export default function LessonPlayer({ domain, concepts, enhancements, lessons, 
 
   if (view === 'page') {
     return (
-      <div className="lp" style={{ minHeight: 0 }}>
+      <div className="lp" ref={rootRef} style={{ minHeight: 0 }}>
         {header}
         <article className="lp-page" key={ci}>
           <span className="lp-eyebrow">{domain}</span>
@@ -329,7 +339,7 @@ export default function LessonPlayer({ domain, concepts, enhancements, lessons, 
 
   const nextLabel = !lastStep ? 'Next' : lastConcept ? practiceLabel : 'Next concept'
   return (
-    <div className="lp">
+    <div className="lp" ref={rootRef}>
       {header}
       <div className="lp-prog" aria-hidden="true">{steps.map((_, i) => <i key={i} className={i <= si ? 'done' : ''} />)}</div>
       <div className="lp-stage">{screen}</div>

@@ -51,7 +51,7 @@ export const MODULES = {
           "Refer the client to a mental health professional for anxiety treatment"
         ],
         "correct": 2,
-        "rationale": "Radical behaviorism treats private events (like anxiety) as behavior that follows the same principles as observable behavior, not as mental constructs. Aligns with Task A-2."
+        "rationale": "Radical behaviorism treats private events (like anxiety) as behavior that follows the same principles as observable behavior, not as mental constructs. Aligns with Task A-3."
       },
       {
         "stem": "Which dimension of Applied Behavior Analysis ensures that interventions can be replicated by others?",
@@ -62,7 +62,7 @@ export const MODULES = {
           "Conceptually systematic"
         ],
         "correct": 1,
-        "rationale": "The technological dimension requires that procedures be described clearly and completely enough that others can replicate them. Aligns with Task A-3."
+        "rationale": "The technological dimension requires that procedures be described clearly and completely enough that others can replicate them. Aligns with Task A-5."
       },
       {
         "stem": "A researcher demonstrates that a specific teaching procedure consistently produces learning across multiple students, settings, and behaviors. This best exemplifies which dimension of ABA?",
@@ -73,7 +73,7 @@ export const MODULES = {
           "Generality"
         ],
         "correct": 3,
-        "rationale": "Generality refers to the extent to which behavior change occurs across different people, settings, behaviors, and time. Aligns with Task A-3."
+        "rationale": "Generality refers to the extent to which behavior change occurs across different people, settings, behaviors, and time. Aligns with Task A-5."
       }
     ]
   },
@@ -147,7 +147,7 @@ export const MODULES = {
           "Positive reinforcer"
         ],
         "correct": 3,
-        "rationale": "The sticker is presented following the behavior and increases the frequency of worksheet completion, making it a positive reinforcer. Aligns with Task B-3."
+        "rationale": "The sticker is presented following the behavior and increases the frequency of worksheet completion, making it a positive reinforcer. Aligns with Task B-4."
       },
       {
         "stem": "A student's disruptive behavior increases when the teacher is present but decreases when the teacher leaves the room. The teacher's presence is functioning as a:",
@@ -158,7 +158,7 @@ export const MODULES = {
           "Punishing stimulus"
         ],
         "correct": 2,
-        "rationale": "The teacher's presence signals that disruptive behavior is more likely to be reinforced or less likely to be punished. Aligns with Task B-10."
+        "rationale": "The teacher's presence signals that disruptive behavior is more likely to be reinforced or less likely to be punished. Aligns with Task B-12."
       },
       {
         "stem": "A behavior analyst implements a DRO schedule where reinforcement is delivered every 5 minutes if no target behavior occurs. This is an example of:",
@@ -169,7 +169,7 @@ export const MODULES = {
           "Fixed-interval reinforcement schedule"
         ],
         "correct": 0,
-        "rationale": "DRO (Differential Reinforcement of Other behavior) delivers reinforcement contingent on the absence of target behavior. Aligns with Task B-3."
+        "rationale": "DRO (Differential Reinforcement of Other behavior) delivers reinforcement contingent on the absence of target behavior. Aligns with Task G-2."
       },
       {
         "stem": "A client engages in hand-flapping when excited about preferred activities. The behavior analyst hypothesizes this is maintained by the sensory stimulation it provides. This is an example of:",
@@ -180,7 +180,7 @@ export const MODULES = {
           "Automatic negative reinforcement"
         ],
         "correct": 2,
-        "rationale": "The behavior produces sensory stimulation that serves as reinforcement, independent of social consequences. Aligns with Task B-3."
+        "rationale": "The behavior produces sensory stimulation that serves as reinforcement, independent of social consequences. Aligns with Task B-6."
       },
       {
         "stem": "A teacher uses a token economy where students earn points for completed assignments. The points can be exchanged for preferred activities. The points function as:",
@@ -191,7 +191,7 @@ export const MODULES = {
           "Conditioned reinforcers"
         ],
         "correct": 3,
-        "rationale": "Points acquire reinforcing properties through pairing with backup reinforcers (preferred activities). Aligns with Task B-4."
+        "rationale": "Points acquire reinforcing properties through pairing with backup reinforcers (preferred activities). Aligns with Task B-7."
       }
     ]
   },
@@ -213,6 +213,14 @@ export const MODULES = {
       {
         "title": "Treatment Integrity and Social Validity: Why They Matter for Data Interpretation",
         "body": "Treatment integrity (procedural fidelity) is the degree to which an intervention is implemented as designed. Low treatment integrity means the intervention has not been adequately tested — behavior change cannot be attributed to the procedure if it was not implemented correctly. Social validity assesses whether intervention goals, procedures, and outcomes are acceptable and meaningful to clients and stakeholders. A critical clinical nuance: high treatment integrity with no behavior change indicates a genuinely ineffective procedure. Low treatment integrity with no behavior change is uninterpretable — you cannot know if the procedure would work because it was not tested. Social validity failures predict poor generalization and maintenance even when procedures are technically effective."
+      },
+      {
+        "title": "Continuous or Discontinuous? How to Classify Any Data Sheet",
+        "body": "Continuous measurement detects every instance of the target behavior during the observation period. Discontinuous measurement can miss instances, because it scores intervals or moments instead of responses. To classify a data sheet, ask whether two responses in a row could leave one mark or no mark. Counting responses, timing each episode, and timing latency are continuous. Interval recording and time sampling are discontinuous. A short observation can still be continuous, because the term describes what is captured during the observation, not how long the observation lasts. An interval score is a percentage of intervals, so never report it as a count of responses."
+      },
+      {
+        "title": "Measuring Efficiency: What Did the Result Cost?",
+        "body": "Effectiveness asks whether behavior changed, and efficiency asks what the change cost in trials, time, or resources. Trials to criterion is the number of response opportunities a learner needs to reach a set performance standard. Compare it across procedures only when the criterion and the difficulty of the targets are the same. Training duration is the total time spent teaching, so divide it by the number of targets mastered when the sets differ in size. Trials and time can disagree, because a procedure may need fewer trials but longer ones. A cost-benefit analysis weighs the gains against staff hours, materials, and lost opportunities. Compare efficiency only among procedures that are effective and acceptable to the learner."
       }
     ],
     "practice": [
@@ -225,7 +233,7 @@ export const MODULES = {
           "Duration recording"
         ],
         "correct": 3,
-        "rationale": "Duration recording measures how long a behavior occurs, which is appropriate for measuring on-task behavior during a work session. Aligns with Task C-1."
+        "rationale": "Duration recording measures how long a behavior occurs, which is appropriate for measuring on-task behavior during a work session. Aligns with Task C-9."
       },
       {
         "stem": "A BCBA is measuring aggressive behavior that occurs at variable rates throughout the day. To account for different observation periods, the most appropriate measure would be:",
@@ -236,7 +244,7 @@ export const MODULES = {
           "Percentage"
         ],
         "correct": 0,
-        "rationale": "Rate (frequency per unit time) accounts for different observation periods and allows for meaningful comparisons. Aligns with Task C-1."
+        "rationale": "Rate (frequency per unit time) accounts for different observation periods and allows for meaningful comparisons. Aligns with Task C-3."
       },
       {
         "stem": "Two observers independently collect data on a client's hand-raising behavior during a 20-minute session. Observer 1 records 15 instances, and Observer 2 records 12 instances. The interobserver agreement is:",
@@ -258,7 +266,7 @@ export const MODULES = {
           "Be unaffected by the length of intervals used"
         ],
         "correct": 1,
-        "rationale": "Partial interval recording scores an interval as occurring if the behavior happens at any point during the interval, leading to overestimation. Aligns with Task C-3."
+        "rationale": "Partial interval recording scores an interval as occurring if the behavior happens at any point during the interval, leading to overestimation. Aligns with Task C-6."
       },
       {
         "stem": "A client's tantrum behavior shows a decreasing trend over the past week, with data points of 8, 6, 5, 3, and 2 occurrences per day. This pattern suggests:",
@@ -269,7 +277,7 @@ export const MODULES = {
           "The intervention is effective"
         ],
         "correct": 3,
-        "rationale": "The consistent decreasing trend suggests the intervention is producing the desired behavior change. Aligns with Task C-3."
+        "rationale": "The consistent decreasing trend suggests the intervention is producing the desired behavior change. Aligns with Task C-11."
       }
     ]
   },
@@ -291,6 +299,18 @@ export const MODULES = {
       {
         "title": "Alternating Treatments Design: Comparison and Carryover",
         "body": "The alternating treatments design (ATD, also called multielement design) rapidly alternates between two or more conditions within or across sessions, allowing comparison of their relative effectiveness with the same participant. Strengths: efficient comparison without lengthy phase changes; suitable for brief experiments. Critical weakness: carryover or sequence effects — exposure to one condition may alter responding in the subsequent condition. Mitigation requires counterbalancing the order of conditions across sessions. Divergence of the data paths (one condition clearly higher than the other) is the visual criterion for effectiveness differences. If paths remain overlapping, conditions are not demonstrably different."
+      },
+      {
+        "title": "Independent and Dependent Variables: Changed vs. Measured",
+        "body": "The independent variable is what the BCBA changes on purpose, and the dependent variable is what is measured to see whether it changed. In most applied work the intervention is the independent variable and the target behavior is the dependent variable. The role in the question decides, not the type of event, because behavior can be either one. If a peer is taught to greet a student more often to see whether the student greets back, the peer's greetings are the independent variable. Treatment integrity data describe the independent variable, and outcome data describe the dependent variable. Anything else that changes at the same time is an extraneous variable, and it becomes a confound when it could explain the result."
+      },
+      {
+        "title": "Single-Case and Group Designs: What Each One Answers Well",
+        "body": "Single-case designs compare each person's behavior across conditions, and group designs usually compare average scores. Single-case designs measure behavior repeatedly, so they show when and how an individual's behavior changes. They also let the BCBA adjust a condition when the data call for it, and they work with very few participants. Group designs suit questions about average effects in a population, and random assignment helps make the groups comparable. They are also practical when each person can be measured only once or twice. An average can hide people who got worse, and one person's result may not hold for others. Single-case research builds generality by repeating the effect across people, settings, and behaviors. Let the question choose the design."
+      },
+      {
+        "title": "Comparative, Component, and Parametric Analyses",
+        "body": "These three analyses ask different questions about intervention. A comparative analysis asks which of two or more different interventions works better. A component analysis asks which parts of a treatment package are responsible for its effect. Parts can be removed one at a time from a package that works, or added one at a time to see what each one contributes. A parametric analysis asks how different values of one variable change its effect, such as a break of 1, 3, or 5 minutes. To tell them apart, ask what differs between the conditions: the treatment, the parts, or the amount. The reasons are practical: use the better treatment, keep the parts that matter, and use the amount that works."
       }
     ],
     "practice": [
@@ -303,7 +323,7 @@ export const MODULES = {
           "Treatment integrity"
         ],
         "correct": 0,
-        "rationale": "Internal validity refers to the degree to which we can be confident that the intervention, rather than other factors, caused the observed change. Aligns with Task D-1."
+        "rationale": "Internal validity refers to the degree to which we can be confident that the intervention, rather than other factors, caused the observed change. Aligns with Task D-2."
       },
       {
         "stem": "A BCBA uses an ABAB design to evaluate an intervention. The primary advantage of this design is:",
@@ -314,7 +334,7 @@ export const MODULES = {
           "It eliminates the need for baseline data"
         ],
         "correct": 1,
-        "rationale": "The ABAB design demonstrates experimental control by showing that behavior changes when the intervention is introduced and withdrawn. Aligns with Task D-2."
+        "rationale": "The ABAB design demonstrates experimental control by showing that behavior changes when the intervention is introduced and withdrawn. Aligns with Task D-4."
       },
       {
         "stem": "In a multiple baseline design across behaviors, the intervention is introduced:",
@@ -325,7 +345,7 @@ export const MODULES = {
           "When the first behavior reaches criterion"
         ],
         "correct": 1,
-        "rationale": "In a multiple baseline across behaviors, the intervention is introduced to different behaviors at different times. Aligns with Task D-3."
+        "rationale": "In a multiple baseline across behaviors, the intervention is introduced to different behaviors at different times. Aligns with Task D-7."
       },
       {
         "stem": "A behavior analyst wants to compare the effectiveness of two different teaching procedures. The most appropriate single-subject design would be:",
@@ -336,7 +356,7 @@ export const MODULES = {
           "Changing criterion design"
         ],
         "correct": 0,
-        "rationale": "An alternating treatments design allows for direct comparison of two or more interventions. Aligns with Task D-4."
+        "rationale": "An alternating treatments design allows for direct comparison of two or more interventions. Aligns with Task D-9."
       },
       {
         "stem": "A researcher observes that a client's behavior improves during the same week that a new medication is started. This represents which threat to internal validity?",
@@ -347,7 +367,7 @@ export const MODULES = {
           "History"
         ],
         "correct": 3,
-        "rationale": "History refers to external events (like starting medication) that occur during the study and could affect the results. Aligns with Task D-1."
+        "rationale": "History refers to external events (like starting medication) that occur during the study and could affect the results. Aligns with Task D-3."
       }
     ]
   },
@@ -369,6 +389,18 @@ export const MODULES = {
       {
         "title": "Competence: Boundaries, Expansion, and Telehealth",
         "body": "BCBAs must practice only within their areas of demonstrated competence — defined by education, training, and supervised experience, NOT by reading a manual or completing a brief workshop. Competence expansion requires seeking relevant training, supervision, and consultation before independently serving a new population or using a new technique. Telehealth raises specific competence considerations: the BCBA must have competence in (1) the clinical area and population, (2) telehealth delivery specifically, and (3) awareness of jurisdiction-specific telehealth regulations and technology safeguards. A critical Ethics Code issue: practicing outside competence without disclosure or supervision is an immediate violation, not a 'learning opportunity.'"
+      },
+      {
+        "title": "What Unethical Behavior Puts at Risk: Self, Others, and the Profession",
+        "body": "Unethical behavior creates risk at three levels: to the behavior analyst, to other people, and to the profession. Risks to the analyst include loss of certification or licensure, legal liability, and loss of employment or contracts. Risks to others include physical or emotional harm, lost treatment time, and loss of privacy. \"Others\" includes families, supervisees, and coworkers, not only the client. Risks to the profession include lost public trust, reduced funding, and less access to services. One act can create risk at all three levels, and a good intention or a good outcome does not remove it. To analyze a case, name who carries each consequence."
+      },
+      {
+        "title": "Relationship Skills: Listening, Feedback, Input, and Collaboration",
+        "body": "Good professional relationships depend on skills that can be defined, practiced, and improved. Active listening means giving full attention, restating what you heard, and checking that you got it right. Accepting feedback means listening without defending yourself, asking for specifics, and stating what you will change. Seeking input means asking for other people's views before a decision is made, while those views can still affect it. Collaborating means setting shared goals and settling disagreements with data and respect for each person's expertise. None of these skills requires you to agree with everything, and none permits you to give up the client's best interest. When a conversation becomes tense, clarify first and solve the problem second."
+      },
+      {
+        "title": "Personal Bias: Catch It Before It Shapes a Decision",
+        "body": "A personal bias is a learned tendency to favor or disfavor a person or an idea without enough evidence. Bias can be positive or negative, and the person who has it may not notice it. It can affect which goals are chosen, how data are scored, who gets extra time, and how a family is described. Confirmation bias is the tendency to look for evidence that fits what you already believe. Good intentions do not prevent bias, so look for patterns in your own decisions. Useful checks include comparing similar cases, using a second observer, and asking what data would change your mind. When you find a bias, correct the decisions it affected, because awareness alone does not fix them."
       }
     ],
     "practice": [
@@ -381,7 +413,7 @@ export const MODULES = {
           "Provide services using general behavior analytic principles"
         ],
         "correct": 1,
-        "rationale": "The Ethics Code requires behavior analysts to work within their competence or obtain appropriate supervision/training. Aligns with Task E-2."
+        "rationale": "The Ethics Code requires behavior analysts to work within their competence or obtain appropriate supervision/training. Aligns with Task E-3."
       },
       {
         "stem": "A behavior analyst discovers that a colleague is implementing an intervention that could be harmful to a client. The analyst's first step should be to:",
@@ -392,7 +424,7 @@ export const MODULES = {
           "Report the situation to the client's family"
         ],
         "correct": 0,
-        "rationale": "The Ethics Code recommends addressing concerns directly with the colleague first, when appropriate. Aligns with Task E-10."
+        "rationale": "The Ethics Code recommends addressing concerns directly with the colleague first, when appropriate. Aligns with Task E-1."
       },
       {
         "stem": "A BCBA is providing supervision to a supervisee who consistently arrives late and unprepared for supervision meetings. The most appropriate initial response is to:",
@@ -403,7 +435,7 @@ export const MODULES = {
           "Reduce the frequency of supervision meetings"
         ],
         "correct": 1,
-        "rationale": "Direct communication about performance issues is the appropriate first step in supervision. Aligns with Task E-4."
+        "rationale": "Direct communication about performance issues is the appropriate first step in supervision. Aligns with Task I-2."
       },
       {
         "stem": "A client's parent asks a behavior analyst to share information about another client's treatment. The analyst should:",
@@ -414,7 +446,7 @@ export const MODULES = {
           "Obtain consent from the other client before sharing"
         ],
         "correct": 1,
-        "rationale": "Confidentiality requires that information about clients not be shared without appropriate consent. Aligns with Task E-5."
+        "rationale": "Confidentiality requires that information about clients not be shared without appropriate consent. Aligns with Task E-4."
       },
       {
         "stem": "A BCBA is asked to provide a service that they believe is not in the client's best interest. The analyst should:",
@@ -425,7 +457,7 @@ export const MODULES = {
           "Refer the client to another provider immediately"
         ],
         "correct": 0,
-        "rationale": "When a requested service is not in the client's best interest, the analyst should discuss alternatives. Aligns with Task E-2."
+        "rationale": "When a requested service is not in the client's best interest, the analyst should discuss alternatives. Aligns with Task E-1."
       }
     ]
   },
@@ -447,6 +479,10 @@ export const MODULES = {
       {
         "title": "Social Validity Assessment: Goals, Procedures, and Outcomes",
         "body": "Social validity assessment, introduced by Wolf (1978), evaluates the social significance of behavior change by examining whether (1) the goals are important to the client and community, (2) the procedures are acceptable and feasible for implementers, and (3) the outcomes make a meaningful difference in the client's life. Social validity is typically assessed via questionnaires, normative comparisons, and structured interviews with clients, caregivers, and community members. Critical clinical nuance: technically effective interventions with low social validity will have poor maintenance and generalization because implementers will not consistently use procedures they find unacceptable. Social validity should be assessed prospectively (at goal-setting) and retrospectively (after treatment)."
+      },
+      {
+        "title": "Cultural Variables in Assessment: Ask, Adjust, Interpret",
+        "body": "Cultural variables are the values, language, customs, roles, and history that shape which behaviors a community expects and reinforces. Identify them early by asking the client and the family, not by assuming from a name, an appearance, or a country of origin. Language affects both the interview and the testing, so use a qualified interpreter and assess in the languages the person uses. Check whether a behavior is a problem, or a missing skill is a need, by the standards of the family and of the settings that matter to them. Then use what you learn to change the tools, the materials, the people present, or the interpretation of results. A cultural note that changes nothing in the assessment is not integration. Families within one culture differ, so treat what you learn as information about this family."
       }
     ],
     "practice": [
@@ -459,7 +495,7 @@ export const MODULES = {
           "An indirect assessment method using interviews"
         ],
         "correct": 3,
-        "rationale": "The BCBA is asking structured questions to gather information about behavior from informants rather than observing directly. Interviews are a foundational indirect assessment tool for generating initial hypotheses. Aligns with Task F-1."
+        "rationale": "The BCBA is asking structured questions to gather information about behavior from informants rather than observing directly. Interviews are a foundational indirect assessment tool for generating initial hypotheses. Aligns with Task F-5."
       },
       {
         "stem": "During a functional behavior assessment, a BCBA administers a rating scale to teachers asking them to rate the frequency and intensity of a student's disruptive behavior across different classroom settings. The teachers report that disruptions are most severe during independent work time. This assessment approach is primarily useful for:",
@@ -470,7 +506,7 @@ export const MODULES = {
           "Establishing a functional relationship between variables"
         ],
         "correct": 0,
-        "rationale": "Rating scales completed by others provide informant-based data about behavior in naturalistic settings without requiring the BCBA to observe directly. While useful for initial screening, they have limitations in precision. Aligns with Task F-1."
+        "rationale": "Rating scales completed by others provide informant-based data about behavior in naturalistic settings without requiring the BCBA to observe directly. While useful for initial screening, they have limitations in precision. Aligns with Task F-5."
       },
       {
         "stem": "A BCBA implements a standard functional analysis with a 6-year-old exhibiting aggressive behavior. Aggression is minimal during the Alone condition, increases significantly during the Attention condition, and remains low during Demand and Play conditions. Based on these results, the behavior is most likely maintained by:",
@@ -481,7 +517,7 @@ export const MODULES = {
           "Punishment contingencies"
         ],
         "correct": 2,
-        "rationale": "Elevated aggression only in the Attention condition, with low rates elsewhere, clearly indicates the behavior is maintained by contingent social attention (positive reinforcement). Aligns with Task F-3."
+        "rationale": "Elevated aggression only in the Attention condition, with low rates elsewhere, clearly indicates the behavior is maintained by contingent social attention (positive reinforcement). Aligns with Task F-6."
       },
       {
         "stem": "A teacher reports that a student \"sometimes\" engages in off-task behavior but cannot provide concrete data about frequency or specific contexts. The BCBA decides to collect baseline data using direct ABC recording in the classroom. This decision reflects the understanding that:",
@@ -492,7 +528,7 @@ export const MODULES = {
           "Indirect assessment methods may not provide the precision needed for intervention planning"
         ],
         "correct": 3,
-        "rationale": "The teacher's vague verbal reports lack the specificity required for effective behavioral intervention. Moving to direct ABC recording provides objective, quantifiable baseline data. Aligns with Task F-2."
+        "rationale": "The teacher's vague verbal reports lack the specificity required for effective behavioral intervention. Moving to direct ABC recording provides objective, quantifiable baseline data. Aligns with Task F-5."
       },
       {
         "stem": "A BCBA is assessing a client's preferences using a paired stimulus preference assessment, presenting two items at a time and recording which item the client selects. This method is most appropriate when:",
@@ -557,7 +593,7 @@ export const MODULES = {
           "Extinction"
         ],
         "correct": 2,
-        "rationale": "Matched stimulation (also called competing stimuli) provides an alternative source of sensory input that matches the reinforcement produced by the problem behavior, thereby reducing the motivation to engage in self-injury. This is a well-established intervention for automatically reinforced behavior. Aligns with Task G-15."
+        "rationale": "Matched stimulation (also called competing stimuli) provides an alternative source of sensory input that matches the reinforcement produced by the problem behavior, thereby reducing the motivation to engage in self-injury. This is a well-established intervention for automatically reinforced behavior. Aligns with Task H-2."
       },
       {
         "stem": "A behavior analyst is designing an intervention for a client whose aggressive behavior is maintained by escape from demands. The intervention should include:",
@@ -568,7 +604,7 @@ export const MODULES = {
           "Using physical restraint when aggression occurs"
         ],
         "correct": 2,
-        "rationale": "For escape-maintained aggression, teaching a functional communication response is most appropriate. Aligns with Task G-14."
+        "rationale": "For escape-maintained aggression, teaching a functional communication response is most appropriate. Aligns with Task G-2."
       },
       {
         "stem": "A client has difficulty with transitions between activities. An appropriate antecedent intervention would be:",
@@ -579,7 +615,7 @@ export const MODULES = {
           "Removing preferred activities during transitions"
         ],
         "correct": 1,
-        "rationale": "Visual schedules are effective antecedent interventions for transition difficulties. Aligns with Task G-1."
+        "rationale": "Visual schedules are effective antecedent interventions for transition difficulties. Aligns with Task G-5."
       },
       {
         "stem": "A behavior analyst wants to increase a client's independent work skills. The most appropriate prompting strategy would be:",
@@ -590,7 +626,7 @@ export const MODULES = {
           "Use a most-to-least prompting hierarchy"
         ],
         "correct": 3,
-        "rationale": "When a client has a history of problem behavior following errors, most-to-least (errorless learning) prompting is preferred because it minimizes errors by starting with the most intrusive prompt and systematically fading to less intrusive levels. This reduces frustration and problem behavior while building toward independence. Aligns with Task G-13."
+        "rationale": "When a client has a history of problem behavior following errors, most-to-least (errorless learning) prompting is preferred because it minimizes errors by starting with the most intrusive prompt and systematically fading to less intrusive levels. This reduces frustration and problem behavior while building toward independence. Aligns with Task G-7."
       },
       {
         "stem": "A client engages in problem behavior when preferred items are not available. An appropriate intervention would be:",
@@ -601,7 +637,7 @@ export const MODULES = {
           "Use punishment when problem behavior occurs"
         ],
         "correct": 1,
-        "rationale": "Teaching tolerance for delays and denials addresses the root cause of the problem behavior. Aligns with Task G-14."
+        "rationale": "Teaching tolerance for delays and denials addresses the root cause of the problem behavior. Aligns with Task G-2."
       }
     ]
   },
@@ -623,6 +659,10 @@ export const MODULES = {
       {
         "title": "Discharge Planning and Fading Services",
         "body": "Responsible discharge planning requires systematic fading rather than abrupt termination. Components include: (1) thinning intervention intensity and frequency using performance data as criteria, (2) training caregivers and natural environment implementers to high fidelity, (3) transitioning from contrived to natural reinforcement schedules, (4) scheduling planned follow-up and booster sessions, and (5) establishing clear re-referral criteria. A common ethics error: continuing services beyond clinical necessity to maintain billing. Conversely, terminating services abruptly without transition planning constitutes abandonment. The Ethics Code requires both avoiding unnecessary services AND ensuring continuity of care during transition."
+      },
+      {
+        "title": "Writing Goals You Can Observe and Measure",
+        "body": "A measurable goal names the learner, the condition, the behavior, and the criterion. The condition states when or where the behavior should happen and what help is allowed. The behavior must be something that two people could see or hear and agree on, so replace words such as understand, improve, and behave. The criterion states how well, how often, or how fast, and usually how many times or days that performance must be shown. The criterion must use the measure that fits the goal, so a goal about speed needs a time measure and not a percentage correct. When possible, state what the learner will do, not only what the learner will stop doing. Set the level from baseline data and from what the setting requires."
       }
     ],
     "practice": [
@@ -635,7 +675,7 @@ export const MODULES = {
           "The intervention selected by the team without client input"
         ],
         "correct": 1,
-        "rationale": "The principle of least restrictiveness requires choosing interventions that are effective while minimizing restriction. Teaching FCT addresses the escape function without physical restraint or curriculum elimination. Aligns with Tasks H-1 and H-2."
+        "rationale": "The principle of least restrictiveness requires choosing interventions that are effective while minimizing restriction. Teaching FCT addresses the escape function without physical restraint or curriculum elimination. Aligns with Task H-2."
       },
       {
         "stem": "A BCBA is designing a treatment plan for a 6-year-old whose parents strongly prefer naturalistic teaching at home over clinic-based discrete trial training. Assessment data support both approaches as equally effective for functional communication. The BCBA acknowledges the parents' preference aligns with their family values. This decision-making process reflects:",
@@ -646,7 +686,7 @@ export const MODULES = {
           "Only interventions with the highest fidelity requirements should be used"
         ],
         "correct": 0,
-        "rationale": "When evidence supports multiple approaches equally, incorporating family preferences and values demonstrates social validity in intervention selection, a core ethical requirement. Aligns with Tasks H-3 and H-4."
+        "rationale": "When evidence supports multiple approaches equally, incorporating family preferences and values demonstrates social validity in intervention selection, a core ethical requirement. Aligns with Task H-2."
       },
       {
         "stem": "During an intervention planning meeting, a BCBA presents treatment options, reviews assessment data, discusses evidence bases, and explains potential risks and benefits. The parents ask questions and agree to proceed. This process exemplifies:",
@@ -657,7 +697,7 @@ export const MODULES = {
           "Ensuring minimal staff training requirements"
         ],
         "correct": 2,
-        "rationale": "Presenting options, explaining risks/benefits, allowing questions, and obtaining agreement constitute the informed consent process required by the Ethics Code before intervention implementation. Aligns with Task H-5."
+        "rationale": "Presenting options, explaining risks/benefits, allowing questions, and obtaining agreement constitute the informed consent process required by the Ethics Code before intervention implementation. Aligns with Task E-1."
       },
       {
         "stem": "A BCBA implements a token economy for on-task behavior. After 4 weeks, on-task behavior increased 30%, but staff deliver tokens at only 60% of planned opportunities. The BCBA's next action should be:",
@@ -668,7 +708,7 @@ export const MODULES = {
           "Collect and analyze treatment integrity data to identify whether poor fidelity is limiting effectiveness"
         ],
         "correct": 3,
-        "rationale": "Before changing interventions, the BCBA must determine whether the intervention itself is ineffective or whether poor implementation fidelity (60%) is limiting outcomes. Aligns with Task H-7."
+        "rationale": "Before changing interventions, the BCBA must determine whether the intervention itself is ineffective or whether poor implementation fidelity (60%) is limiting outcomes. Aligns with Task H-6."
       },
       {
         "stem": "An intervention teaching appropriate attention-seeking is effective in trained settings but shows no generalization to untrained hallway settings. Data-based review suggests the BCBA should:",
@@ -679,7 +719,7 @@ export const MODULES = {
           "Plan for generalization by training the intervention in target settings with additional staff"
         ],
         "correct": 3,
-        "rationale": "Lack of generalization indicates the need for explicit generalization programming across settings and people rather than abandoning an otherwise effective intervention. Aligns with Task H-6."
+        "rationale": "Lack of generalization indicates the need for explicit generalization programming across settings and people rather than abandoning an otherwise effective intervention. Aligns with Task G-15."
       }
     ]
   },
@@ -724,7 +764,7 @@ export const MODULES = {
           "Immediately recommend the RBT take a leave of absence"
         ],
         "correct": 0,
-        "rationale": "Before corrective action, the supervisor must identify controlling variables through functional assessment. The decline could stem from multiple sources requiring different interventions. Aligns with Task I-2."
+        "rationale": "Before corrective action, the supervisor must identify controlling variables through functional assessment. The decline could stem from multiple sources requiring different interventions. Aligns with Task I-6."
       },
       {
         "stem": "A supervisor implements Behavioral Skills Training (BST) to teach a supervisee how to conduct preference assessments. Which sequence represents the correct order of BST components?",
@@ -746,7 +786,7 @@ export const MODULES = {
           "Terminating the relationship immediately without documentation to limit further professional liability"
         ],
         "correct": 0,
-        "rationale": "Insurance billing fraud is a serious ethical violation requiring immediate reporting, thorough documentation, and corrective action. Delaying or ignoring the violation risks further harm. Aligns with Task I-2."
+        "rationale": "Insurance billing fraud is a serious ethical violation requiring immediate reporting, thorough documentation, and corrective action. Delaying or ignoring the violation risks further harm. Aligns with Task E-1."
       },
       {
         "stem": "A supervisor is evaluating their own effectiveness by examining supervisee competency gains, retention rates, ethical compliance, and client outcomes. This approach best represents:",

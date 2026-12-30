@@ -574,6 +574,68 @@ export const LESSONS = {
      "text": "Social validity failures predict poor generalization and maintenance even when procedures are technically effective."
     }
    ]
+  },
+  {
+   "lead": "Ask whether every response during the observation gets its own record.",
+   "beats": [
+    {
+     "head": "Continuous detects every instance.",
+     "text": "Continuous measurement detects every instance of the target behavior during the observation period."
+    },
+    {
+     "head": "Discontinuous can miss some.",
+     "text": "Discontinuous measurement can miss instances, because it scores intervals or moments instead of responses."
+    },
+    {
+     "head": "Ask the two-response question.",
+     "text": "To classify a data sheet, ask whether two responses in a row could leave one mark or no mark."
+    },
+    {
+     "head": "Sort the common methods.",
+     "text": "Counting responses, timing each episode, and timing latency are continuous. Interval recording and time sampling are discontinuous."
+    },
+    {
+     "head": "Length does not decide it.",
+     "text": "A short observation can still be continuous, because the term describes what is captured during the observation, not how long the observation lasts."
+    },
+    {
+     "head": "Interval scores are not counts.",
+     "text": "An interval score is a percentage of intervals, so never report it as a count of responses."
+    }
+   ]
+  },
+  {
+   "lead": "Once a procedure works, ask how many trials, how much time, and what resources it took.",
+   "beats": [
+    {
+     "head": "Efficiency is the cost of change.",
+     "text": "Effectiveness asks whether behavior changed, and efficiency asks what the change cost in trials, time, or resources."
+    },
+    {
+     "head": "Count trials to criterion.",
+     "text": "Trials to criterion is the number of response opportunities a learner needs to reach a set performance standard."
+    },
+    {
+     "head": "Keep the comparison fair.",
+     "text": "Compare it across procedures only when the criterion and the difficulty of the targets are the same."
+    },
+    {
+     "head": "Track teaching time per target.",
+     "text": "Training duration is the total time spent teaching, so divide it by the number of targets mastered when the sets differ in size."
+    },
+    {
+     "head": "Trials and time can disagree.",
+     "text": "Trials and time can disagree, because a procedure may need fewer trials but longer ones."
+    },
+    {
+     "head": "Weigh gains against costs.",
+     "text": "A cost-benefit analysis weighs the gains against staff hours, materials, and lost opportunities."
+    },
+    {
+     "head": "Effective comes first.",
+     "text": "Compare efficiency only among procedures that are effective and acceptable to the learner."
+    }
+   ]
   }
  ],
  "Experimental Design": [
@@ -664,6 +726,89 @@ export const LESSONS = {
      "text": "Divergence of the data paths (one condition clearly higher than the other) is the visual criterion for effectiveness differences. If paths remain overlapping, conditions are not demonstrably different."
     }
    ]
+  },
+  {
+   "lead": "One variable is changed on purpose, and the other is measured to see what happens.",
+   "beats": [
+    {
+     "head": "One is changed, one is measured.",
+     "text": "The independent variable is what the BCBA changes on purpose, and the dependent variable is what is measured to see whether it changed."
+    },
+    {
+     "head": "Know the usual pattern.",
+     "text": "In most applied work the intervention is the independent variable and the target behavior is the dependent variable."
+    },
+    {
+     "head": "The role decides, not the event.",
+     "text": "The role in the question decides, not the type of event, because behavior can be either one. If a peer is taught to greet a student more often to see whether the student greets back, the peer's greetings are the independent variable."
+    },
+    {
+     "head": "Each has its own data.",
+     "text": "Treatment integrity data describe the independent variable, and outcome data describe the dependent variable."
+    },
+    {
+     "head": "Watch for other changes.",
+     "text": "Anything else that changes at the same time is an extraneous variable, and it becomes a confound when it could explain the result."
+    }
+   ]
+  },
+  {
+   "lead": "Single-case designs show what happens to a person, and group designs show what happens on average.",
+   "beats": [
+    {
+     "head": "Each one compares something different.",
+     "text": "Single-case designs compare each person's behavior across conditions, and group designs usually compare average scores."
+    },
+    {
+     "head": "Single-case shows individual change.",
+     "text": "Single-case designs measure behavior repeatedly, so they show when and how an individual's behavior changes. They also let the BCBA adjust a condition when the data call for it, and they work with very few participants."
+    },
+    {
+     "head": "Group designs show average effects.",
+     "text": "Group designs suit questions about average effects in a population, and random assignment helps make the groups comparable. They are also practical when each person can be measured only once or twice."
+    },
+    {
+     "head": "Each one has a blind spot.",
+     "text": "An average can hide people who got worse, and one person's result may not hold for others."
+    },
+    {
+     "head": "Repeated effects build generality.",
+     "text": "Single-case research builds generality by repeating the effect across people, settings, and behaviors."
+    },
+    {
+     "head": "Let the question choose.",
+     "text": "Let the question choose the design."
+    }
+   ]
+  },
+  {
+   "lead": "Ask what differs between the conditions: the treatment, the parts, or the amount.",
+   "beats": [
+    {
+     "head": "Three analyses, three questions.",
+     "text": "These three analyses ask different questions about intervention."
+    },
+    {
+     "head": "Comparative: which treatment?",
+     "text": "A comparative analysis asks which of two or more different interventions works better."
+    },
+    {
+     "head": "Component: which parts?",
+     "text": "A component analysis asks which parts of a treatment package are responsible for its effect. Parts can be removed one at a time from a package that works, or added one at a time to see what each one contributes."
+    },
+    {
+     "head": "Parametric: how much?",
+     "text": "A parametric analysis asks how different values of one variable change its effect, such as a break of 1, 3, or 5 minutes."
+    },
+    {
+     "head": "Look at what differs.",
+     "text": "To tell them apart, ask what differs between the conditions: the treatment, the parts, or the amount."
+    },
+    {
+     "head": "Each one has a practical purpose.",
+     "text": "The reasons are practical: use the better treatment, keep the parts that matter, and use the amount that works."
+    }
+   ]
   }
  ],
  "Ethical and Professional Issues": [
@@ -740,6 +885,101 @@ export const LESSONS = {
     {
      "head": "Practicing outside competence is an immediate violation.",
      "text": "A critical Ethics Code issue: practicing outside competence without disclosure or supervision is an immediate violation, not a 'learning opportunity.'"
+    }
+   ]
+  },
+  {
+   "lead": "Name who carries each consequence: the analyst, other people, or the whole profession.",
+   "beats": [
+    {
+     "head": "Risk falls at three levels.",
+     "text": "Unethical behavior creates risk at three levels: to the behavior analyst, to other people, and to the profession."
+    },
+    {
+     "head": "Risks to the analyst.",
+     "text": "Risks to the analyst include loss of certification or licensure, legal liability, and loss of employment or contracts."
+    },
+    {
+     "head": "Risks to other people.",
+     "text": "Risks to others include physical or emotional harm, lost treatment time, and loss of privacy. \"Others\" includes families, supervisees, and coworkers, not only the client."
+    },
+    {
+     "head": "Risks to the profession.",
+     "text": "Risks to the profession include lost public trust, reduced funding, and less access to services."
+    },
+    {
+     "head": "One act can create all three.",
+     "text": "One act can create risk at all three levels, and a good intention or a good outcome does not remove it."
+    },
+    {
+     "head": "Name who carries each one.",
+     "text": "To analyze a case, name who carries each consequence."
+    }
+   ]
+  },
+  {
+   "lead": "Listen and check, take feedback, ask early, and build on shared goals.",
+   "beats": [
+    {
+     "head": "These skills can be practiced.",
+     "text": "Good professional relationships depend on skills that can be defined, practiced, and improved."
+    },
+    {
+     "head": "Listen, restate, check.",
+     "text": "Active listening means giving full attention, restating what you heard, and checking that you got it right."
+    },
+    {
+     "head": "Take feedback without defending.",
+     "text": "Accepting feedback means listening without defending yourself, asking for specifics, and stating what you will change."
+    },
+    {
+     "head": "Ask before you decide.",
+     "text": "Seeking input means asking for other people's views before a decision is made, while those views can still affect it."
+    },
+    {
+     "head": "Build on shared goals.",
+     "text": "Collaborating means setting shared goals and settling disagreements with data and respect for each person's expertise."
+    },
+    {
+     "head": "Respect is not agreement.",
+     "text": "None of these skills requires you to agree with everything, and none permits you to give up the client's best interest."
+    },
+    {
+     "head": "Clarify first, solve second.",
+     "text": "When a conversation becomes tense, clarify first and solve the problem second."
+    }
+   ]
+  },
+  {
+   "lead": "Look for a pattern in your own decisions, check it, and correct what it affected.",
+   "beats": [
+    {
+     "head": "Bias gets ahead of the evidence.",
+     "text": "A personal bias is a learned tendency to favor or disfavor a person or an idea without enough evidence."
+    },
+    {
+     "head": "It can favor or disfavor.",
+     "text": "Bias can be positive or negative, and the person who has it may not notice it."
+    },
+    {
+     "head": "It shapes ordinary decisions.",
+     "text": "It can affect which goals are chosen, how data are scored, who gets extra time, and how a family is described."
+    },
+    {
+     "head": "Confirmation bias filters evidence.",
+     "text": "Confirmation bias is the tendency to look for evidence that fits what you already believe."
+    },
+    {
+     "head": "Look at patterns, not intentions.",
+     "text": "Good intentions do not prevent bias, so look for patterns in your own decisions."
+    },
+    {
+     "head": "Build in checks.",
+     "text": "Useful checks include comparing similar cases, using a second observer, and asking what data would change your mind."
+    },
+    {
+     "head": "Correct the decision.",
+     "text": "When you find a bias, correct the decisions it affected, because awareness alone does not fix them."
     }
    ]
   }
@@ -822,6 +1062,35 @@ export const LESSONS = {
     {
      "head": "Assess before and after treatment.",
      "text": "Social validity should be assessed prospectively (at goal-setting) and retrospectively (after treatment)."
+    }
+   ]
+  },
+  {
+   "lead": "Ask the family early, adjust the assessment, and interpret results by standards that matter to them.",
+   "beats": [
+    {
+     "head": "Culture shapes what is expected.",
+     "text": "Cultural variables are the values, language, customs, roles, and history that shape which behaviors a community expects and reinforces."
+    },
+    {
+     "head": "Ask, do not assume.",
+     "text": "Identify them early by asking the client and the family, not by assuming from a name, an appearance, or a country of origin."
+    },
+    {
+     "head": "Language matters twice.",
+     "text": "Language affects both the interview and the testing, so use a qualified interpreter and assess in the languages the person uses."
+    },
+    {
+     "head": "Check what counts as a need.",
+     "text": "Check whether a behavior is a problem, or a missing skill is a need, by the standards of the family and of the settings that matter to them."
+    },
+    {
+     "head": "Change the assessment.",
+     "text": "Then use what you learn to change the tools, the materials, the people present, or the interpretation of results. A cultural note that changes nothing in the assessment is not integration."
+    },
+    {
+     "head": "This family, not every family.",
+     "text": "Families within one culture differ, so treat what you learn as information about this family."
     }
    ]
   }
@@ -1175,6 +1444,39 @@ export const LESSONS = {
     {
      "head": "The Ethics Code requires continuity of care.",
      "text": "The Ethics Code requires both avoiding unnecessary services AND ensuring continuity of care during transition."
+    }
+   ]
+  },
+  {
+   "lead": "Name the learner, the condition, the behavior, and the criterion, so that anyone could score it.",
+   "beats": [
+    {
+     "head": "A goal has four parts.",
+     "text": "A measurable goal names the learner, the condition, the behavior, and the criterion."
+    },
+    {
+     "head": "Condition: when, where, what help.",
+     "text": "The condition states when or where the behavior should happen and what help is allowed."
+    },
+    {
+     "head": "Behavior: seen or heard.",
+     "text": "The behavior must be something that two people could see or hear and agree on, so replace words such as understand, improve, and behave."
+    },
+    {
+     "head": "Criterion: what counts as mastery.",
+     "text": "The criterion states how well, how often, or how fast, and usually how many times or days that performance must be shown."
+    },
+    {
+     "head": "Fit the measure to the goal.",
+     "text": "The criterion must use the measure that fits the goal, so a goal about speed needs a time measure and not a percentage correct."
+    },
+    {
+     "head": "Say what the learner will do.",
+     "text": "When possible, state what the learner will do, not only what the learner will stop doing."
+    },
+    {
+     "head": "Base the level on data.",
+     "text": "Set the level from baseline data and from what the setting requires."
     }
    ]
   }

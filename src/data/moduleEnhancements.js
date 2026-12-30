@@ -513,6 +513,51 @@ export const MODULE_ENHANCEMENTS = {
         answer: "It fails SOCIAL VALIDITY (specifically, acceptability of the procedures to stakeholders). Even effective procedures collapse without stakeholder buy-in — long-term outcomes depend on continued implementation. The BCBA should redesign for usability: shorter sessions, fewer materials, embedded routines.",
         hint: "Effectiveness data isn't enough — Wolf (1978) added another dimension that asks: do real people accept this?"
       }
+    },
+    {
+      // concept[4]: Continuous or Discontinuous? How to Classify Any Data Sheet
+      example: "Two RBTs measure a 10-year-old's pencil tapping. The first clicks a counter for every tap during a 5-minute sample. The second watches the whole 40-minute class and checks a box for each minute in which any tapping occurs. The teacher assumes that the second method is continuous because someone is always watching. Their BCBA, Ms. Whitaker, explains that ten taps in one minute would leave only one check, so the second method is discontinuous. The 5-minute count is continuous, because every tap in those five minutes is recorded.",
+      keyTerms: [
+        { term: "Continuous measurement", def: "Measurement in which every instance of the behavior is detected during the observation period." },
+        { term: "Discontinuous measurement", def: "Measurement in which some instances may go undetected, as in interval recording and time sampling." },
+        { term: "Observation period", def: "The span of time in which data are collected, whether it is 5 minutes or a full day." },
+        { term: "Percentage of intervals", def: "The number of scored intervals divided by all intervals; it is not a count of responses." }
+      ],
+      quickCheck: {
+        prompt: "An aide writes the start and stop time of every crying episode, but only between 9:00 and 9:30. Is this continuous or discontinuous measurement, and why?",
+        answer: "It is continuous. Every episode between 9:00 and 9:30 gets its own record, so no instance in the observation period is missed or merged with another. The 30-minute limit makes the observation short. It does not change how the behavior is recorded while the aide is observing.",
+        hint: "Ask what would happen on the data sheet if two episodes came close together."
+      },
+      categorize: {
+        title: "Sort each recording procedure.",
+        categories: [
+          { id: "cont", label: "Continuous", short: "C", color: "#16a34a" },
+          { id: "disc", label: "Discontinuous", short: "D", color: "#2563eb" }
+        ],
+        items: [
+          { text: "A caregiver writes down when each nap starts and when it ends.", correct: "cont", explanation: "Every nap gets its own timed record." },
+          { text: "Every 5 minutes an aide looks up and marks whether the student is seated.", correct: "disc", explanation: "Anything that happens between checks is not recorded." },
+          { text: "A counter is clicked once for each bite of lunch.", correct: "cont", explanation: "Each bite is counted." },
+          { text: "A box is checked if any humming occurs in a 15-second interval.", correct: "disc", explanation: "Several hums in one interval leave one check." },
+          { text: "A timer runs from the instruction to the first step of the task.", correct: "cont", explanation: "Latency is timed for each instruction." },
+          { text: "An interval is scored only if reading lasts for all 20 seconds.", correct: "disc", explanation: "Reading that fills only part of an interval leaves no mark." }
+        ]
+      }
+    },
+    {
+      // concept[5]: Measuring Efficiency: What Did the Result Cost?
+      example: "A 12-year-old is learning to make change. Dr. Flores teaches 10 amounts with real coins and 10 matched amounts with a tablet program, using the same mastery criterion. The coin set takes 40 trials and 60 minutes. The tablet set takes 60 trials and 30 minutes. The coins win on trials to criterion, and the tablet wins on time, at 3 minutes per amount instead of 6. The school already owns the tablet, the student likes both, and class time is short, so Dr. Flores uses the tablet for new amounts and checks each one with real coins.",
+      keyTerms: [
+        { term: "Efficiency", def: "How much time, effort, or money a procedure needs to produce its effect." },
+        { term: "Trials to criterion", def: "The number of response opportunities needed to reach a preset level of performance." },
+        { term: "Training duration", def: "The total time spent teaching, often reported per target mastered." },
+        { term: "Cost-benefit analysis", def: "A comparison of the gains from a procedure with the resources it uses." }
+      ],
+      quickCheck: {
+        prompt: "Procedure A needs 50 trials of 30 seconds each. Procedure B needs 30 trials of 90 seconds each. The targets and the criterion are the same. Which one is more efficient?",
+        answer: "It depends on the measure, so name it. Procedure B is more efficient in trials to criterion, 30 instead of 50. Procedure A is more efficient in training duration, 25 minutes instead of 45. If teaching time is the limited resource, Procedure A is the better choice.",
+        hint: "Multiply the number of trials by the length of each trial."
+      }
     }
   ],
 
@@ -595,6 +640,67 @@ export const MODULE_ENHANCEMENTS = {
         answer: "The flaw is no COUNTERBALANCING — exposure to A immediately before B every time means any carryover from A could be inflating or deflating B's apparent effect. The conclusion isn't safe. To fix: alternate the order randomly or counterbalance (ABBA, BAAB, etc.) so any carryover effects are distributed equally across conditions.",
         hint: "If one condition is always seen second, what could be carrying over?"
       }
+    },
+    {
+      // concept[4]: Independent and Dependent Variables: Changed vs. Measured
+      example: "Ms. Alvarez, a BCBA, wants to know whether a visual timer shortens a 6-year-old's cleanup time. The timer is the independent variable, and minutes to finish cleanup is the dependent variable. Each day an aide records whether the timer was started, which shows that the independent variable was in place. In the second week the class also gets lighter toy bins. Cleanup time falls, but Ms. Alvarez cannot credit the timer yet. The new bins changed at the same time and could explain the result.",
+      keyTerms: [
+        { term: "Independent variable", def: "The condition that is changed on purpose to test its effect." },
+        { term: "Dependent variable", def: "The behavior or outcome that is measured to see whether it changes." },
+        { term: "Extraneous variable", def: "Anything other than the independent variable that could affect the results." },
+        { term: "Confound", def: "An extraneous variable that changes along with the independent variable and could explain the result." }
+      ],
+      quickCheck: {
+        prompt: "A supervisor gives three RBTs written feedback every day to see whether their data entry becomes more accurate. Name the independent variable, the dependent variable, and one thing the supervisor should record about the independent variable.",
+        answer: "The daily written feedback is the independent variable. The accuracy of data entry is the dependent variable, even though the behavior belongs to staff and not to a client. The supervisor should record whether each RBT received the feedback every day, because that shows the independent variable was delivered as planned.",
+        hint: "Which one does the supervisor control, and which one is she waiting to see?"
+      }
+    },
+    {
+      // concept[5]: Single-Case and Group Designs: What Each One Answers Well
+      example: "A school district is considering a homework app. The superintendent asks whether the app raises average math scores across 40 schools, so the research office randomly assigns schools and compares group means. A BCBA asks whether the app helps Devon, a 13-year-old who rarely turns in work, so she records his daily completion with and without the app. The district finds an average gain of 6 points, which does not tell the BCBA what the app will do for Devon. Devon's graph shows a clear effect, which does not tell the superintendent what to expect across the district.",
+      keyTerms: [
+        { term: "Single-case design", def: "A design in which each participant's behavior is measured repeatedly and compared across conditions." },
+        { term: "Group design", def: "A design that compares outcomes, usually averages, between groups of participants." },
+        { term: "Random assignment", def: "Placing participants in groups by chance so that the groups are likely to be similar." },
+        { term: "Replication", def: "Repeating an effect within or across participants to increase confidence and show generality." }
+      ],
+      quickCheck: {
+        prompt: "A funder says that a single-case study of four children \"proves nothing, because four is too small a sample.\" How should a BCBA respond?",
+        answer: "Sample size is the basis for confidence in a group design, not in a single-case design. In a single-case design, confidence comes from repeated measurement and from showing the effect again within and across participants. If the study used a sound design and showed the effect with all four children, the evidence for control is strong. The study does not estimate the average effect in a population, and more replications would show how widely the effect holds.",
+        hint: "Where does each kind of design get its evidence of control?"
+      }
+    },
+    {
+      // concept[6]: Comparative, Component, and Parametric Analyses
+      example: "A homework program for a 15-year-old combines a checklist, a daily text message to his mother, and points. It works, but it takes staff 50 minutes a day. Dr. Boateng removes the text message and then the checklist, and completion stays high. When she removes the points, completion falls, so the points stay. That was a component analysis. Next she tests 5, 10, and 20 points per assignment, a parametric analysis, and finds that 10 points work as well as 20. Later she compares the points program with a self-monitoring app, which is a comparative analysis.",
+      keyTerms: [
+        { term: "Comparative analysis", def: "An analysis that tests two or more different interventions against each other." },
+        { term: "Component analysis", def: "An analysis that identifies which parts of a treatment package produce its effect." },
+        { term: "Parametric analysis", def: "An analysis that tests different values of one independent variable." },
+        { term: "Treatment package", def: "An intervention made up of two or more parts that are used together." }
+      ],
+      quickCheck: {
+        prompt: "A team asks, \"Would 3 minutes of attention work as well as 10 minutes after each completed chore?\" Which analysis answers this question, and why does the answer matter?",
+        answer: "A parametric analysis, because the conditions differ only in the amount of one variable, minutes of attention. The answer matters because the team could deliver less attention if 3 minutes works as well as 10. Calling it comparative would be a mistake, because attention is the same intervention at both values.",
+        hint: "Does the treatment change, or does only the amount change?"
+      },
+      categorize: {
+        title: "Sort each question by the analysis that answers it.",
+        categories: [
+          { id: "cmp", label: "Comparative", short: "CMP", color: "#16a34a" },
+          { id: "com", label: "Component", short: "COM", color: "#2563eb" },
+          { id: "par", label: "Parametric", short: "PAR", color: "#dc2626" }
+        ],
+        items: [
+          { text: "Does peer tutoring or computer practice teach math facts faster?", correct: "cmp", explanation: "Two different interventions are tested against each other." },
+          { text: "Does the package still work without its response cost?", correct: "com", explanation: "One part is removed from a package." },
+          { text: "Does a 10-second prompt delay work better than a 2-second delay?", correct: "par", explanation: "One variable is tested at two values." },
+          { text: "Do video models or written steps lead to better job performance?", correct: "cmp", explanation: "The two treatments are different in kind." },
+          { text: "Does adding praise to a picture schedule improve the results?", correct: "com", explanation: "One part is added to see what it contributes." },
+          { text: "How many problems can be required before each break?", correct: "par", explanation: "The amount of one variable changes." }
+        ]
+      }
     }
   ],
 
@@ -675,6 +781,67 @@ export const MODULE_ENHANCEMENTS = {
         answer: "Two boundaries: (1) POPULATION — new age group with different developmental norms and intervention approaches, (2) MODALITY + JURISDICTION — telehealth has its own clinical and regulatory requirements, and a new state means new licensure rules. Ethical practice requires competence expansion (training, supervision, consultation) BEFORE seeing clients, plus verifying state licensure/portability and telehealth-specific regulations. Disclosure to families is required if she's still building competence.",
         hint: "Multiple competence dimensions can shift at once — which ones changed for her?"
       }
+    },
+    {
+      // concept[4]: What Unethical Behavior Puts at Risk: Self, Others, and the Profession
+      example: "A BCBA posts a short video of a client's progress on a private social media account without written consent. The child is smiling, and the comments are kind. A neighbor recognizes the child and tells others about the diagnosis. The family loses privacy and stops services, which is harm to others. The BCBA faces a complaint and loses the job, which is harm to self. The school puts off hiring another behavior analyst, which is harm to the profession. The client's real progress and the BCBA's good intentions prevented none of it.",
+      keyTerms: [
+        { term: "Risk to self", def: "Consequences for the analyst, such as loss of certification, legal liability, or loss of employment." },
+        { term: "Risk to others", def: "Harm to clients, families, supervisees, or coworkers, including lost treatment time and lost privacy." },
+        { term: "Risk to the profession", def: "Damage to public trust, funding, or access to services across the field." },
+        { term: "Legal liability", def: "Legal responsibility for harm that a person's actions or failures to act have caused." }
+      ],
+      quickCheck: {
+        prompt: "An analyst keeps using a restrictive procedure for two months after the data show that it is not working, and does not tell the family. Name one risk at each level.",
+        answer: "Others: the client goes without effective treatment and stays under a restriction that is not helping, and the family cannot make an informed choice. Self: the analyst could face a complaint, loss of certification, or legal action. Profession: the family and the team may lose trust in behavior analysis and turn down services that would help.",
+        hint: "Ask who is affected now, who answers for it later, and who hears about it."
+      },
+      categorize: {
+        title: "Sort each consequence by who carries it.",
+        categories: [
+          { id: "self", label: "The analyst", short: "SELF", color: "#16a34a" },
+          { id: "oth", label: "Other people", short: "OTH", color: "#2563eb" },
+          { id: "prof", label: "The profession", short: "PROF", color: "#dc2626" }
+        ],
+        items: [
+          { text: "A state board suspends the analyst's license.", correct: "self", explanation: "The analyst loses the right to practice." },
+          { text: "A client goes four months without an effective plan.", correct: "oth", explanation: "The client loses treatment time." },
+          { text: "Lawmakers cite the case when they debate cutting coverage for behavioral services.", correct: "prof", explanation: "The whole field may lose funding." },
+          { text: "An RBT is hurt using a procedure that no one trained her to use.", correct: "oth", explanation: "Supervisees and coworkers count as others." },
+          { text: "The analyst is named in a lawsuit.", correct: "self", explanation: "The analyst carries the legal liability." },
+          { text: "Pediatricians in the area stop referring families to any behavior analyst.", correct: "prof", explanation: "Lost trust limits access to services from the whole field." }
+        ]
+      }
+    },
+    {
+      // concept[5]: Relationship Skills: Listening, Feedback, Input, and Collaboration
+      example: "At a team meeting an occupational therapist tells Ms. Tran, a BCBA, that the new table schedule ignores the student's need to move. Ms. Tran wants to explain her data. Instead she says, \"You are seeing that he sits too long and then falls apart. Did I get that right?\" The therapist agrees and adds that movement breaks helped last year. Ms. Tran asks the therapist and the teacher to help write the next version. They agree on one goal, more completed work without distress, and plan to compare two weeks with movement breaks to the two weeks before.",
+      keyTerms: [
+        { term: "Active listening", def: "Giving full attention, restating what was said, and checking that you understood it." },
+        { term: "Accepting feedback", def: "Listening without defending yourself, asking for specifics, and stating what you will change." },
+        { term: "Seeking input", def: "Asking for the views of the people affected while a decision can still change." },
+        { term: "Collaboration", def: "Working toward shared goals, with decisions informed by data and by the expertise of each person." }
+      ],
+      quickCheck: {
+        prompt: "A parent says, \"Nobody asked us before you changed the bedtime plan.\" Which skill was missing, and what should the BCBA say first?",
+        answer: "Seeking input was missing, because the family was not asked while the plan could still change. The first reply should show active listening and own the mistake, such as, \"You should have been asked, and you were not. Do I have that right?\" After that, the BCBA can ask what the family wants bedtime to look like and revise the plan with them.",
+        hint: "Look at when the family should have been asked, and hold off on solutions in the first sentence."
+      }
+    },
+    {
+      // concept[6]: Personal Bias: Catch It Before It Shapes a Decision
+      example: "Mr. Haddad, a BCBA, reviews his last 12 intake reports. He recommended caregiver training to all seven families in which a parent had finished college and to only one of the other five. He had written \"limited capacity\" in the other reports, with no data to support it. He had not planned this, and he thinks of himself as fair. He asks a colleague to review the five cases without the education section and then offers training to the four families who did not get the offer. He also adds a line to his intake form: \"For each service not offered, state the evidence.\"",
+      keyTerms: [
+        { term: "Personal bias", def: "A learned tendency to favor or disfavor a person or an idea without enough evidence." },
+        { term: "Confirmation bias", def: "The tendency to look for and trust evidence that fits what you already believe." },
+        { term: "Self-monitoring for bias", def: "Regularly reviewing your own decisions for patterns across similar cases." },
+        { term: "Blind review", def: "A review by someone who does not know the detail that might bias the judgment." }
+      ],
+      quickCheck: {
+        prompt: "A BCBA is sure that her new plan is working. She shows the team three good days and says that two bad days \"were not typical.\" Which bias might this be, and what is one check?",
+        answer: "It might be confirmation bias, because she is counting the evidence that fits her belief and explaining away the rest. One check is to graph every day and decide in advance which data will show that the plan is not working. Another is to ask a colleague who does not know when the plan started to judge the graph.",
+        hint: "Which data did she keep, and which did she set aside?"
+      }
     }
   ],
 
@@ -753,6 +920,21 @@ export const MODULE_ENHANCEMENTS = {
         prompt: "Wolf (1978) named three levels of social validity. Name them, and give one example question per level you'd ask a stakeholder.",
         answer: "GOALS: 'Is reducing this behavior really important for the client's life?' PROCEDURES: 'Are the methods we're using acceptable to you?' OUTCOMES: 'Is the change you're seeing meaningful in everyday life?' Each level can be assessed at different points (pre-treatment for goals, mid-treatment for procedures, post-treatment for outcomes).",
         hint: "Goals → Procedures → Outcomes. Each is a different question stakeholders should answer."
+      }
+    },
+    {
+      // concept[4]: Cultural Variables in Assessment: Ask, Adjust, Interpret
+      example: "Leila, an 8-year-old, is referred because she \"refuses to speak up.\" The school's rating scale lists giving opinions to adults as a skill expected at her age. Her BCBA, Ms. Okafor, interviews the family with a qualified interpreter. Leila's grandmother explains that children in their home wait until an adult invites them to speak. Her mother adds that she does want Leila to ask for help at school. Ms. Okafor observes in both settings, stops counting the rating scale item as a deficit, and adds asking a teacher for help as a need that the family and the school share.",
+      keyTerms: [
+        { term: "Cultural variables", def: "Values, language, customs, roles, and history that shape which behaviors are expected and reinforced." },
+        { term: "Integration", def: "Changing the assessment or its interpretation because of what was learned about culture." },
+        { term: "Qualified interpreter", def: "A trained, neutral person who interprets accurately and protects confidentiality." },
+        { term: "Overgeneralizing", def: "Treating what is true of some members of a group as true of this client." }
+      ],
+      quickCheck: {
+        prompt: "An assessment report says, \"The family recently immigrated. Cultural factors were considered.\" Nothing else in the report mentions culture. What is missing?",
+        answer: "The report does not show what the BCBA asked, what the family said, or what changed as a result. Recent immigration alone does not say which languages the client uses, who makes decisions, or which skills the family values. The report should state what was learned and how it changed the tools, the materials, the people present, or the interpretation of the results.",
+        hint: "Look for one thing in the assessment that is different because of what was learned."
       }
     }
   ],
@@ -990,6 +1172,21 @@ export const MODULE_ENHANCEMENTS = {
         prompt: "An insurance company informs you that funding ends in 2 weeks. The client still has goals in progress. What's the BACB-aligned response, and what would constitute abandonment?",
         answer: "BACB-aligned: notify the family immediately, propose a structured transition plan (training caregivers, scheduling booster sessions, providing referrals to comparable services, sharing program documentation). Abandonment = abrupt discharge without any transition planning, referrals, or warning. Even with funding cut, the BCBA's obligation is to protect continuity of care, not just walk away.",
         hint: "Cutting services is sometimes unavoidable. What separates acceptable termination from abandonment?"
+      }
+    },
+    {
+      // concept[4]: Writing Goals You Can Observe and Measure
+      example: "A draft goal for a 17-year-old reads, \"Will improve job skills.\" His BCBA, Mr. Duarte, watches two shifts at the grocery store. The student bags correctly for 2 of 10 customers without help, and the store expects every order to be bagged before the next customer pays. The new goal reads, \"Given a customer's order and no prompts from staff, he will bag all items, with cold items together and heavy items on the bottom, for 9 of 10 customers on 3 shifts in a row.\" The job coach and the store manager score the same five orders and agree on all five, so the wording is clear enough to use.",
+      keyTerms: [
+        { term: "Condition", def: "The part of a goal that states when, where, and with what help the behavior should happen." },
+        { term: "Observable behavior", def: "An action that two people could see or hear and agree on." },
+        { term: "Criterion", def: "The level of performance that counts as mastery, and usually how consistently it must be shown." },
+        { term: "Baseline", def: "Performance before the intervention starts, used to set a level that is ambitious and realistic." }
+      ],
+      quickCheck: {
+        prompt: "What is wrong with this goal, and how would you rewrite it? \"When given a worksheet, Ana will know her multiplication facts with 90% accuracy.\"",
+        answer: "\"Know\" cannot be seen or heard, the worksheet is not described, and the goal does not say whether one score of 90% is enough. One rewrite is, \"Given a worksheet of 40 mixed multiplication facts, Ana will write at least 36 correct answers within 3 minutes on 3 school days in a row.\" The time limit belongs in the goal only if speed matters.",
+        hint: "Check for the four parts, and then ask whether two people would score it the same way."
       }
     }
   ],

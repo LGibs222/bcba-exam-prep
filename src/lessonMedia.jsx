@@ -260,6 +260,85 @@ export const LESSON_MEDIA = {
     ], null, true),
     steps: [null, 1, 3, null, null, null, null], finalStep: 3,
   },
+  [`${MEAS}::Continuous or Discontinuous? How to Classify Any Data Sheet`]: {
+    Diagram: cmp([
+      ['Continuous', ['Counting responses', 'Timing each episode', 'Timing latency']],
+      ['Discontinuous', ['Interval recording', 'Time sampling']],
+    ]),
+    steps: [1, 2, 2, 2, null, null], finalStep: 2,
+  },
+  [`${MEAS}::Measuring Efficiency: What Did the Result Cost?`]: {
+    Diagram: seq([
+      ['Trials to criterion', 'Opportunities needed to reach the standard'],
+      ['Training duration', 'Total time spent teaching'],
+      ['Cost-benefit analysis', 'Gains weighed against resources'],
+    ], null, true),
+    steps: [null, 3, null, 3, null, 3, null], focus: [null, [0], null, [1], null, [2], null], finalStep: 3,
+  },
+  [`${EXP}::Independent and Dependent Variables: Changed vs. Measured`]: {
+    Diagram: cmp([
+      ['Independent variable', ['Changed on purpose', 'Usually the intervention', 'Shown in treatment integrity data']],
+      ['Dependent variable', ['Measured to see whether it changed', 'Usually the target behavior', 'Shown in outcome data']],
+    ]),
+    steps: [2, 2, null, 2, null], finalStep: 2,
+  },
+  [`${EXP}::Single-Case and Group Designs: What Each One Answers Well`]: {
+    Diagram: cmp([
+      ['Single-case design', ['Repeated measures of each person', 'Shows when and how behavior changed']],
+      ['Group design', ['Average scores of groups', 'Suits questions about a population']],
+    ]),
+    steps: [2, 1, 2, null, null, null], finalStep: 2,
+  },
+  [`${EXP}::Comparative, Component, and Parametric Analyses`]: {
+    Diagram: seq([
+      ['Comparative: which treatment?', 'Two or more different interventions'],
+      ['Component: which parts?', 'Parts removed or added one at a time'],
+      ['Parametric: how much?', 'Different values of one variable'],
+    ], null, true),
+    steps: [3, 3, 3, 3, 3, null], focus: [null, [0], [1], [2], null, null], finalStep: 3,
+  },
+  [`${ETH}::What Unethical Behavior Puts at Risk: Self, Others, and the Profession`]: {
+    Diagram: seq([
+      ['Self', 'Certification, liability, employment'],
+      ['Others', 'Harm, lost treatment time, lost privacy'],
+      ['Profession', 'Trust, funding, access to services'],
+    ], null, true),
+    steps: [3, 3, 3, 3, 3, null], focus: [null, [0], [1], [2], null, null], finalStep: 3,
+  },
+  [`${ETH}::Relationship Skills: Listening, Feedback, Input, and Collaboration`]: {
+    Diagram: seq([
+      ['Active listening', 'Restate it and check'],
+      ['Accepting feedback', 'Ask for specifics, state the change'],
+      ['Seeking input', 'Ask before the decision'],
+      ['Collaborating', 'Shared goals and data'],
+    ], null, true),
+    steps: [null, 4, 4, 4, 4, null, null], focus: [null, [0], [1], [2], [3], null, null], finalStep: 4,
+  },
+  [`${ETH}::Personal Bias: Catch It Before It Shapes a Decision`]: {
+    Diagram: seq([
+      ['Look for a pattern', 'In your own decisions'],
+      ['Check it', 'Similar cases, a second observer'],
+      ['Correct it', 'Fix the decisions it affected'],
+    ]),
+    steps: [null, null, null, null, 1, 2, 3], finalStep: 3,
+  },
+  [`${ASSESS}::Cultural Variables in Assessment: Ask, Adjust, Interpret`]: {
+    Diagram: seq([
+      ['Ask', 'The client and the family, early'],
+      ['Adjust', 'Tools, materials, people present'],
+      ['Interpret', 'By standards that matter to the family'],
+    ]),
+    steps: [null, 1, null, null, 3, null], finalStep: 3,
+  },
+  [`${SEL}::Writing Goals You Can Observe and Measure`]: {
+    Diagram: seq([
+      ['Learner', 'Who'],
+      ['Condition', 'When, where, and what help'],
+      ['Behavior', 'What two people can see or hear'],
+      ['Criterion', 'What counts as mastery'],
+    ], null, true),
+    steps: [4, 4, 4, 4, null, null, null], focus: [null, [1], [2], [3], null, null, null], finalStep: 4,
+  },
 }
 
 export const mediaFor = (domain, title) => LESSON_MEDIA[`${domain}::${title}`] || null
